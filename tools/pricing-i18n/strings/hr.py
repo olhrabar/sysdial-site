@@ -44,4 +44,10 @@ j_sub="Pretplatite se za", j_buy="Kupite za", monthly_prices="Mjesečne cijene. 
 terms_monthly="Obnavlja se svaki mjesec dok ne otkažete. Uključena je svaka buduća verzija.",
 terms_once="Platite jednom i zadržite SysDial Pro 1.x sa svakim ažuriranjem 1.x. Sljedeća glavna verzija uz popust za vlasnike 1.x.",
 no_renew="Bez obnove", about2="Otprilike 2 godine godišnjeg plana", unit_once="jednom",
+a4h="Notarizirano od Applea",
+a4p="Svako preuzimanje potpisano je našim Developer ID-jem, a Apple ga provjerava prije objave. macOS to potvrđuje kad otvorite aplikaciju.",
+qs="Je li SysDial siguran za instalaciju?",
+as_="Da. Svaka verzija potpisana je našim Apple Developer ID-jem i notarizirana: Apple je provjerava na zlonamjerni softver prije nego što je objavimo. macOS to provjerava pri prvom otvaranju SysDiala, pa ga ne blokira.",
+qnet="SysDial Pro se na poslu ne uključuje. Zašto?",
+anet="Neke poslovne mreže i antivirusne aplikacije otvaraju sigurne veze kako bi ih pregledale i zamjenjuju naš certifikat svojim. SysDial odbija takve veze kako bi vaša licenca i poruke ostale privatni. Isprobajte drugu mrežu, na primjer hotspot na telefonu, ili zamolite IT odjel da dopusti api.sysdial.app i download.sysdial.app.",
 )

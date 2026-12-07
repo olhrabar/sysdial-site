@@ -203,7 +203,21 @@ details[open].langsw .list { animation: langswIn .16s ease-out; }
 }
 .button { transition: transform .35s var(--ease), opacity .3s; }
 .button[aria-disabled="true"] { opacity: .55; cursor: default; }
-.cta .note { color: var(--muted); font-size: 15px; }
+.cta .note { color: var(--muted); font-size: 15px; flex-basis: 100%; }
+/* Notarized by Apple: пігулка після кнопки Download; підказка лише там, де є наведення */
+.notary { position: relative; display: inline-flex; align-items: center; gap: 6px; min-height: 28px; padding: 5px 11px 5px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font: 600 12px/1.3 var(--mono); letter-spacing: .08em; text-transform: uppercase; text-decoration: none; transition: color .15s, border-color .15s; }
+.notary .ic { flex: none; width: 14px; height: 14px; color: var(--teal); }
+.notary:hover, .notary:focus-visible { color: var(--ink); border-color: color-mix(in srgb, var(--teal) 50%, var(--line)); }
+.notary-tip { position: absolute; left: 0; top: calc(100% + 8px); z-index: 5; width: max-content; max-width: 260px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); box-shadow: 0 18px 36px -16px rgba(16, 20, 28, .35); font: 400 13px/1.4 var(--font); letter-spacing: 0; text-transform: none; opacity: 0; pointer-events: none; transition: opacity .15s; }
+.notary:hover .notary-tip { opacity: 1; transition-delay: .3s; }
+.notary:focus-visible .notary-tip { opacity: 1; transition-delay: 0s; }
+@media (hover: none) { .notary-tip { display: none; } }
+@media (prefers-color-scheme: dark) { .notary-tip { box-shadow: 0 20px 40px -16px rgba(0, 0, 0, .55); } }
+@media (prefers-reduced-motion: reduce) { .notary, .notary-tip { transition: none; } .notary:hover .notary-tip { transition-delay: 0s; } }
+@media (max-width: 560px) {
+  .cta { flex-direction: column; align-items: flex-start; }
+  .notary::after { content: ""; position: absolute; inset: -8px 0; }
+}
 /* Скріни вже мають прозорі заокруглені кути — тінь за їхньою формою, а не прямокутником */
 .shot img { filter: var(--shadow); height: auto; }   /* width/height в розмітці лише резервують місце */
 .shot .placeholder {
@@ -1359,7 +1373,7 @@ html:not(.js) .hx-ctl { display: none; }
 .pc-buy .button:hover { opacity: .88; }
 .pp-col .button, .pp-foot a { scroll-margin-top: 108px; }
 
-.assure { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 40px; }
+.assure { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin-top: 40px; }
 .assure h3 { margin: 0 0 6px; font: 600 12.5px var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--teal-ink); }
 .assure p { margin: 0; font-size: 15px; color: var(--muted); max-width: 34ch; }
 
@@ -1404,7 +1418,7 @@ html:not(.js) .hx-ctl { display: none; }
 .doc .meta { color: var(--muted); font-size: 15px; margin: 0 0 8px; }
 
 @media (max-width: 900px) {
-  .assure { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .assure { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 24px; }
   .two-col { grid-template-columns: minmax(0, 1fr); }
   .pp-cols { grid-template-columns: minmax(0, 1fr); }
   .pp-col { padding: 24px 20px; }
@@ -1442,3 +1456,4 @@ html:not(.js) .hx-ctl { display: none; }
 /* У заголовках назва без фіолетового — колір заголовка (рішення власника) */
 :is(h1, h2, h3) .brand-pro, :is(h1, h2, h3) .brand-pro > span { color: inherit; }
 @media print { .brand-pro, .brand-pro > span { color: inherit; } }
+@media (max-width: 560px) { .assure { grid-template-columns: minmax(0, 1fr); } }

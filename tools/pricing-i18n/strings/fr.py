@@ -44,4 +44,10 @@ j_sub="S’abonner pour", j_buy="Acheter pour", monthly_prices="Tarifs mensuels.
 terms_monthly="Se renouvelle chaque mois jusqu’à votre résiliation. Toutes les versions futures incluses.",
 terms_once="Payez une fois et gardez SysDial Pro 1.x avec toutes les mises à jour 1.x. La prochaine version majeure à tarif réduit pour les détenteurs de la 1.x.",
 no_renew="Sans renouvellement", about2="Environ 2 ans d’offre annuelle", unit_once="une fois",
+a4h="Notarisée par Apple",
+a4p="Chaque téléchargement est signé avec notre Developer ID et vérifié par Apple avant sa publication. macOS le confirme quand vous ouvrez l’app.",
+qs="SysDial est-il sûr à installer ?",
+as_="Oui. Chaque version est signée avec notre Apple Developer ID et notarisée : Apple l’analyse à la recherche de logiciels malveillants avant que nous la publiions. macOS le vérifie à la première ouverture de SysDial, donc il ne la bloque pas.",
+qnet="SysDial Pro ne s’active pas au travail. Pourquoi ?",
+anet="Certains réseaux d’entreprise et antivirus ouvrent les connexions sécurisées pour les inspecter et remplacent notre certificat par le leur. SysDial refuse ces connexions pour garder votre licence et vos messages privés. Essayez un autre réseau, par exemple le partage de connexion de votre téléphone, ou demandez à votre service informatique d’autoriser api.sysdial.app et download.sysdial.app.",
 )

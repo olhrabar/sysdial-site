@@ -44,4 +44,10 @@ j_sub="Abonează-te pentru", j_buy="Cumpără pentru", monthly_prices="Prețuri 
 terms_monthly="Se reînnoiește în fiecare lună până anulezi. Fiecare versiune viitoare este inclusă.",
 terms_once="Plătești o dată și păstrezi SysDial Pro 1.x cu fiecare actualizare 1.x. Următoarea versiune majoră cu reducere pentru proprietarii de 1.x.",
 no_renew="Fără reînnoiri", about2="Cam 2 ani de plan anual", unit_once="o dată",
+a4h="Notarizat de Apple",
+a4p="Fiecare descărcare este semnată cu Developer ID-ul nostru și verificată de Apple înainte de lansare. macOS confirmă asta când deschizi aplicația.",
+qs="Este SysDial sigur de instalat?",
+as_="Da. Fiecare versiune este semnată cu Apple Developer ID-ul nostru și notarizată: Apple o scanează pentru software rău intenționat înainte să o publicăm. macOS verifică asta la prima deschidere a SysDial, deci nu o blochează.",
+qnet="SysDial Pro nu se activează la serviciu. De ce?",
+anet="Unele rețele de serviciu și aplicații antivirus deschid conexiunile sigure ca să le inspecteze și înlocuiesc certificatul nostru cu al lor. SysDial refuză astfel de conexiuni ca să-ți păstreze licența și mesajele private. Încearcă altă rețea, de exemplu hotspotul telefonului, sau cere echipei IT să permită api.sysdial.app și download.sysdial.app.",
 )
