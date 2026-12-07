@@ -44,4 +44,10 @@ j_sub="Abonneren voor", j_buy="Kopen voor", monthly_prices="Maandprijzen. ", onc
 terms_monthly="Wordt elke maand verlengd tot je opzegt. Elke toekomstige versie inbegrepen.",
 terms_once="Betaal één keer en houd SysDial Pro 1.x met elke 1.x-update. De volgende hoofdversie met korting voor 1.x-bezitters.",
 no_renew="Geen verlenging", about2="Ongeveer 2 jaar van het jaarabonnement", unit_once="eenmalig",
+a4h="Genotariseerd door Apple",
+a4p="Elke download is ondertekend met onze Developer ID en vóór release door Apple gecontroleerd. macOS bevestigt dat wanneer je de app opent.",
+qs="Is SysDial veilig om te installeren?",
+as_="Ja. Elke versie is ondertekend met onze Apple Developer ID en genotariseerd: Apple scant de versie op schadelijke software voordat we hem publiceren. macOS controleert dit wanneer je SysDial voor het eerst opent, dus de app wordt niet geblokkeerd.",
+qnet="SysDial Pro gaat op het werk niet aan. Waarom?",
+anet="Sommige werknetwerken en antivirusapps openen beveiligde verbindingen om ze te inspecteren en vervangen ons certificaat door dat van henzelf. SysDial weigert zulke verbindingen, zodat je licentie en berichten privé blijven. Probeer een ander netwerk, zoals de hotspot van je telefoon, of vraag je IT-afdeling om api.sysdial.app en download.sysdial.app toe te staan.",
 )
