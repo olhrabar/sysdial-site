@@ -44,4 +44,10 @@ j_sub="Předplatit pro", j_buy="Koupit pro", monthly_prices="Měsíční ceny. "
 terms_monthly="Obnovuje se každý měsíc, dokud nezrušíte. Každá budoucí verze v ceně.",
 terms_once="Zaplaťte jednou a ponechte si SysDial Pro 1.x se všemi aktualizacemi 1.x. Další hlavní verze se slevou pro majitele 1.x.",
 no_renew="Bez obnovování", about2="Asi 2 roky ročního tarifu", unit_once="jednou",
+a4h="Notarizováno Apple",
+a4p="Každé stažení je podepsané naším Developer ID a před vydáním zkontrolované společností Apple. macOS to potvrdí, když aplikaci otevřete.",
+qs="Je SysDial bezpečný k instalaci?",
+as_="Ano. Každá verze je podepsaná naším Apple Developer ID a notarizovaná: Apple ji před zveřejněním prohledá na škodlivý software. macOS to ověří při prvním otevření SysDial, a proto ho neblokuje.",
+qnet="SysDial Pro se v práci nezapne. Proč?",
+anet="Některé pracovní sítě a antivirové aplikace otevírají zabezpečená spojení, aby je mohly kontrolovat, a nahrazují náš certifikát svým. SysDial taková spojení odmítá, aby vaše licence a zprávy zůstaly soukromé. Zkuste jinou síť, například hotspot v telefonu, nebo požádejte IT oddělení o povolení api.sysdial.app a download.sysdial.app.",
 )

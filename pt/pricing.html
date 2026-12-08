@@ -133,6 +133,7 @@
         <div><h3>14 dias grátis</h3><p>Toda cópia nova do SysDial começa com 14 dias de <span class="brand-pro">SysDial&nbsp;<span>Pro</span></span>. Sem cartão, sem conta.</p></div>
         <div><h3>Reembolso em 30 dias</h3><p>Não é para você? Peça em até 30 dias e você recebe todo o seu dinheiro de volta, sem perguntas.</p></div>
         <div><h3>Sem conta</h3><p><span class="brand-pro">SysDial&nbsp;<span>Pro</span></span> é ativado por um link no seu e-mail. Sem senha, sem login, sem análises no app.</p></div>
+        <div><h3>Notarizado pela Apple</h3><p>Cada download é assinado com o nosso Developer ID e verificado pela Apple antes do lançamento. O macOS confirma isso quando você abre o app.</p></div>
       </div>
     </div>
   </section>
@@ -182,6 +183,7 @@
       <h2 data-reveal>Perguntas</h2>
       <div class="faq" data-reveal>
       <details><summary>O que acontece quando o teste termina?<svg class="ic" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><p>O SysDial continua funcionando como a versão gratuita: números ao vivo na barra de menu e o painel de cartões. A janela, o histórico e as outras ferramentas de <span class="brand-pro">SysDial&nbsp;<span>Pro</span></span> ficam ocultos, não apagados. O histórico continua sendo gravado — compre <span class="brand-pro">SysDial&nbsp;<span>Pro</span></span> e está tudo lá.</p></details>
+      <details id="notarized"><summary>O SysDial é seguro para instalar?<svg class="ic" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><p>Sim. Cada versão é assinada com o nosso Apple Developer ID e notarizada: a Apple a analisa em busca de software malicioso antes de a publicarmos. O macOS verifica isso na primeira vez que você abre o SysDial, então não o bloqueia.</p></details>
       <details><summary>Preciso de uma conta?<svg class="ic" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><p>Não. Você paga com seu endereço de e-mail e enviamos o link de ativação para lá. Não há senha nem nada para entrar.</p></details>
       <details><summary>O que conta como um Mac?<svg class="ic" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><p>Cada Mac em que <span class="brand-pro">SysDial&nbsp;<span>Pro</span></span> está ativado. Reinstalar o SysDial no mesmo Mac não usa outro.</p></details>
       <details><summary>Como mudo <span class="brand-pro">SysDial&nbsp;<span>Pro</span></span> para um Mac novo?<svg class="ic" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><p>No Mac antigo, abra os ajustes do SysDial (Settings → About) e escolha Remove from this Mac. Depois abra o e-mail de ativação no Mac novo. Se o Mac antigo não existe mais, escreva para support@sysdial.app e nós o liberamos.</p></details>
@@ -191,6 +193,7 @@
       <details><summary>Como funcionam os reembolsos?<svg class="ic" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><p>Peça em até 30 dias após qualquer pagamento, inclusive uma renovação, e você recebe todo o seu dinheiro de volta, sem perguntas. Responda ao recibo ou escreva para support@sysdial.app. Depois de um reembolso, o SysDial volta para o Free em até um dia. Seus dados ficam no seu Mac.</p></details>
       <details><summary>Por que o preço é diferente no pagamento?<svg class="ic" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><p>Os preços aqui são em dólares americanos. No pagamento, a Paddle mostra o preço na sua moeda e soma o IVA ou o imposto sobre vendas onde o seu país exige. Empresas podem informar um número de IVA no pagamento.</p></details>
       <details><summary>Quem vende o SysDial?<svg class="ic" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><p>Os pedidos são tratados pela Paddle.com, nossa revendedora e merchant of record. A Paddle recebe o pagamento, cuida dos impostos e faz os reembolsos. Nunca vemos os dados do seu cartão.</p></details>
+      <details id="faq-network"><summary>O <span class="brand-pro">SysDial&nbsp;<span>Pro</span></span> não ativa no trabalho. Por quê?<svg class="ic" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><p>Algumas redes de trabalho e antivírus abrem conexões seguras para inspecioná-las e trocam o nosso certificado pelo deles. O SysDial recusa essas conexões para manter sua licença e suas mensagens privadas. Tente outra rede, como o ponto de acesso do seu celular, ou peça à sua equipe de TI para liberar api.sysdial.app e download.sysdial.app.</p></details>
       </div>
     </div>
   </section>
@@ -331,7 +334,7 @@
     const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
     rv.forEach((el) => io.observe(el));
   } else rv.forEach((el) => el.classList.add('in'));
-  if (location.hash && $(location.hash)) $(location.hash).scrollIntoView();
+  if (location.hash && $(location.hash)) { const h = $(location.hash); if (h.tagName === 'DETAILS') h.open = true; h.scrollIntoView(); }
   // перемикач мови: клік поза межами і Escape закривають відкриту панель
   document.addEventListener('click', (e) => {
     document.querySelectorAll('.langsw[open]').forEach((d) => { if (!d.contains(e.target)) d.open = false; });
