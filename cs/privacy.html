@@ -58,7 +58,7 @@
   <div class="wrap">
 <h1>Zásady ochrany soukromí SysDialu</h1>
 <p><em>Tento překlad je poskytován pro usnadnění. Závazné je anglické znění na adrese <a href="https://sysdial.app/privacy.html">https://sysdial.app/privacy.html</a>.</em></p>
-<p><strong>Datum účinnosti:</strong> 22. listopadu 2026</p>
+<p><strong>Datum účinnosti:</strong> 7. prosince 2026</p>
 <p>SysDial je systémový monitor pro lištu menu macOS, vytvořený Oleksandrem Hrabarem („my“, „nás“). Tyto zásady vysvětlují, jak SysDial nakládá s informacemi na vašem Macu. Platí pro obě edice: SysDial ze sysdial.app (Direct) a SysDial z Mac App Store. Platí také pro web sysdial.app.</p>
 <h2>Stručně</h2>
 <ul>
@@ -66,7 +66,7 @@
 <li>Aplikace nemá žádné účty, žádnou reklamu, analytiku třetích stran ani sledování. Jedinou výjimkou jsou anonymní počty použití popsané níže (jen edice Direct), které můžete vypnout.</li>
 <li>Web sysdial.app počítá návštěvy pomocí Cloudflare Web Analytics – bez cookies a bez vaší identifikace.</li>
 <li>Vše, co SysDial měří, zůstává na vašem Macu.</li>
-<li>SysDial navazuje jen několik síťových spojení, uvedených níže. K nám se dostane jen kontrola licence a anonymní počty použití v edici Direct (počty můžete vypnout) a – jen pokud se rozhodnete ji odeslat – zpětná vazba; odesílají jen to, co je k tomu potřeba.</li>
+<li>SysDial navazuje jen několik síťových spojení, uvedených níže. K nám se dostane jen kontrola licence, denní kontrola aktualizací a anonymní počty použití v edici Direct (kontrolu aktualizací i počty můžete vypnout) a – jen pokud se rozhodnete ji odeslat – zpětná vazba; odesílají jen to, co je k tomu potřeba.</li>
 </ul>
 <h2>Co SysDial čte na vašem Macu</h2>
 <p>Aby mohl zobrazovat své hodnoty, SysDial za běhu čte informace z macOS:</p>
@@ -131,10 +131,11 @@
 <li><strong>Veřejná IP adresa.</strong> Aby zobrazil vaši veřejnou IP adresu na kartě Síť, SysDial si ji vyžádá z api.ipify.org. Stejně jako jakýkoli web, který navštívíte, tato služba vidí vaši IP adresu v okamžiku požadavku. Můžete to vypnout v Nastavení → Obecné → Zobrazit veřejnou IP.</li>
 <li><strong>Kontroly kvality internetu (SysDial Pro).</strong> Pro měření latence a zjišťování výpadků SysDial otevírá krátká spojení na známé veřejné servery (Cloudflare 1.1.1.1 a Google 8.8.8.8) a vyhledává náhodný název přes váš DNS server. Při těchto kontrolách se neodesílají žádná data o vás ani o vašem Macu; provozovatelé těchto serverů vidí spojení z vaší IP adresy, stejně jako u jakéhokoli jiného spojení.</li>
 <li><strong>Aktivace a kontrola licence (edice Direct).</strong> Když aktivujete SysDial Pro a poté zhruba jednou denně, SysDial kontaktuje náš licenční server na adrese api.sysdial.app. Odesílá váš aktivační kód nebo licenční token, otisk vašeho Macu (jednosměrný hash jeho hardwarového ID, který nelze převést zpět na toto ID; protože je propojen s vaší licencí, považuje se za osobní údaj) a název modelu vašeho Macu, například „MacBook Pro (16-inch, Nov 2023)“, abyste své Macy dokázali rozlišit. Používáme to pouze k započítání, kolik Maců vaši licenci používá, a k vypnutí Pro, pokud jsou za nákup vráceny peníze nebo je licence zrušena. Pokud jste offline, nic se nemění. Běží na Cloudflare a databáze je v EU.</li>
+<li><strong>Kontrola aktualizací (edice Direct).</strong> Zhruba jednou denně se SysDial zeptá serveru download.sysdial.app, zda je k dispozici nová verze. Požadavek obsahuje jen čísla verzí SysDial a Sparkle (aktualizačního frameworku); žádné informace o vás ani o vašem Macu se neodesílají. Náš server o této kontrole nic neukládá, ani vaši IP adresu. Když aktualizaci nainstalujete, server stažení započítá podle dne, verze aplikace a země, stejně jako stažení z webu. Kontrolu můžete vypnout v Settings → About → Updates → Check for updates automatically. Edici Mac App Store aktualizuje App Store.</li>
 <li><strong>Zpětná vazba (jen pokud ji odešlete).</strong> Když ve formuláři zpětné vazby stisknete „Send“, SysDial odešle vaši zprávu na api.sysdial.app/v1/feedback — viz část „Zpětná vazba“ níže. Jinak se nic neodesílá.</li>
 <li><strong>Anonymní počty použití (edice Direct).</strong> Při prvním spuštění a na konci bezplatné zkušební doby SysDial odešle ID instalace, událost (první spuštění nebo konec zkušební doby), edici, verzi aplikace a číslo sestavení na api.sysdial.app/v1/events — viz část „Anonymní počty použití“ níže. Můžete je vypnout v Settings → About → Share anonymous usage counts.</li>
 </ul>
-<p>Kromě kontroly licence, anonymních počtů použití, které necháte zapnuté, a zpětné vazby, kterou se rozhodnete poslat, SysDial neodesílá vaše naměřené hodnoty, historii, jména aplikací ani žádná jiná data nám ani nikomu jinému.</p>
+<p>Kromě kontroly licence, kontroly aktualizací, anonymních počtů použití, které necháte zapnuté, a zpětné vazby, kterou se rozhodnete poslat, SysDial neodesílá vaše naměřené hodnoty, historii, jména aplikací ani žádná jiná data nám ani nikomu jinému.</p>
 <h2>Oprávnění, o která SysDial může požádat</h2>
 <ul>
 <li><strong>Oznámení:</strong> k zobrazení upozornění, která zapnete. Oznámení se vytvářejí na vašem Macu.</li>
@@ -148,11 +149,11 @@
 </ul>
 <h2>Web sysdial.app</h2>
 <p>Abychom věděli, kolik lidí web navštěvuje a které stránky čtou, používá web <strong>Cloudflare Web Analytics</strong>. Tato služba nepoužívá cookies, nic neukládá do vašeho prohlížeče a nesleduje vás napříč jinými weby. Zaznamenává otevřenou stránku, web, ze kterého přicházíte, typ prohlížeče a zařízení, vaši zemi a rychlost načtení stránky. Platí zásady ochrany osobních údajů společnosti Cloudflare.</p>
-<p>Web je hostován na GitHub Pages. Jako u každého webu vidí GitHub a Cloudflare vaši IP adresu, když prohlížeč stránku načítá. Když si stahujete SysDial, náš server stahování započítá podle dne, verze aplikace a země – vaši IP adresu neukládá. Web nemá žádnou reklamu, žádné další sledovací nástroje ani formuláře.</p>
+<p>Web je hostován na GitHub Pages. Jako u každého webu vidí GitHub a Cloudflare vaši IP adresu, když prohlížeč stránku načítá. Když si stahujete SysDial nebo aktualizaci, náš server stahování započítá podle dne, verze aplikace a země – vaši IP adresu neukládá. Web nemá žádnou reklamu, žádné další sledovací nástroje ani formuláře.</p>
 <h2>Poskytovatelé služeb</h2>
 <p>K provozu SysDialu využíváme několik služeb. Každá zpracovává údaje jen proto, aby nám poskytla svou službu:</p>
 <ul>
-<li><strong>Cloudflare</strong> — provozuje licenční server a jeho databázi (v EU), doménu webu a Web Analytics.</li>
+<li><strong>Cloudflare</strong> — provozuje licenční server a jeho databázi (v EU), server pro stahování a aktualizace, doménu webu a Web Analytics.</li>
 <li><strong>Resend</strong> — odesílá aktivační e-maily a e-maily o „správě vašich Maců“ (z EU).</li>
 <li><strong>GitHub</strong> — hostuje web.</li>
 <li><strong>Paddle</strong> — prodává SysDial Pro jako merchant of record (oficiální prodejce). U plateb je Paddle samostatným správcem podle vlastních zásad ochrany osobních údajů.</li>
@@ -174,6 +175,7 @@
 <li><strong>Aktivace licence, denní kontrola a e-maily k licenci</strong>: abychom vám poskytli SysDial Pro, který jste si koupili nebo dostali (plnění smlouvy, GDPR čl. 6 odst. 1 písm. b).</li>
 <li><strong>Statistiky návštěvnosti webu a odpovídání na e-maily podpoře</strong>: náš oprávněný zájem na provozu a zlepšování SysDialu (čl. 6 odst. 1 písm. f).</li>
 <li><strong>Anonymní počty použití (edice Direct)</strong>: náš oprávněný zájem chápat v součtech, kolik zkušebních dob končí nákupem a které verze aplikace si vedou nejlépe, při použití minimálních pseudonymizovaných údajů a snadného vypnutí (čl. 6 odst. 1 písm. f).</li>
+<li><strong>Kontroly aktualizací (edice Direct)</strong>: náš oprávněný zájem udržovat SysDial bezpečný a funkční, bez odesílání osobních údajů a se snadným vypnutím (čl. 6 odst. 1 písm. f).</li>
 </ul>
 <h2>Vaše práva</h2>
 <p>Můžete nás požádat, abychom vám ukázali údaje, které o vás uchováváme, opravili je, smazali je, předali vám je v přenositelném formátu nebo přestali či omezili jejich používání. Napište na support@sysdial.app z adresy, kterou jste použili při nákupu, a odpovíme do jednoho měsíce. Smazáním údajů o vaší licenci se SysDial Pro na vašich Macích vypne.</p>
@@ -189,7 +191,7 @@
 <h2>Děti</h2>
 <p>SysDial vědomě neshromažďuje osobní údaje od nikoho, včetně dětí.</p>
 <h2>Změny těchto zásad</h2>
-<p>Pokud by SysDial začal s daty pracovat jinak — například kdybychom přidali automatické kontroly aktualizací — aktualizujeme tyto zásady a datum účinnosti výše ještě před vydáním dané změny.</p>
+<p>Pokud SysDial začne s daty nakládat jinak, tyto zásady i výše uvedené datum účinnosti aktualizujeme před vydáním změny.</p>
 <h2>Kdo je odpovědný</h2>
 <p>Správcem vašich osobních údajů je Oleksandr Hrabar, Polsko (NIP 8993044767, VAT EU PL8993044767).
 E-mail: support@sysdial.app

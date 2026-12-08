@@ -57,7 +57,7 @@
 <main class="doc">
   <div class="wrap">
 <h1>SysDial Privacy Policy</h1>
-<p><strong>Effective date:</strong> November 22, 2026</p>
+<p><strong>Effective date:</strong> December 7, 2026</p>
 <p>SysDial is a system monitor for the macOS menu bar, made by Oleksandr Hrabar ("we", "us"). This policy explains what SysDial does with information on your Mac. It applies to both editions: SysDial from sysdial.app (Direct) and SysDial from the Mac App Store. It also covers the sysdial.app website.</p>
 <h2>The short version</h2>
 <ul>
@@ -65,7 +65,7 @@
 <li>The app has no accounts, no advertising, no third-party analytics and no tracking. The only exception is the anonymous usage counts described below (Direct edition only), which you can turn off.</li>
 <li>The sysdial.app website counts visits with Cloudflare Web Analytics, which uses no cookies and doesn't identify you.</li>
 <li>Everything SysDial measures stays on your Mac.</li>
-<li>SysDial makes only a few network connections, listed below. The only ones that reach us are the license check and the anonymous usage counts in the Direct edition (you can turn the counts off) and, only if you choose to send it, feedback; they send only what's needed for that.</li>
+<li>SysDial makes only a few network connections, listed below. The only ones that reach us are the license check, the daily update check and the anonymous usage counts in the Direct edition (you can turn the update check and the counts off) and, only if you choose to send it, feedback; they send only what's needed for that.</li>
 </ul>
 <h2>What SysDial reads on your Mac</h2>
 <p>To show its readings, SysDial reads information from macOS while it runs:</p>
@@ -130,10 +130,11 @@
 <li><strong>Public IP address.</strong> To show your public IP in the Network card, SysDial requests it from api.ipify.org. Like any website you visit, that service sees your IP address when the request is made. You can turn this off in Settings → General → Show public IP.</li>
 <li><strong>Internet quality checks (SysDial Pro).</strong> To measure latency and detect outages, SysDial opens short connections to well-known public servers (Cloudflare 1.1.1.1 and Google 8.8.8.8) and looks up a random name through your DNS server. No data about you or your Mac is sent in these checks; the operators of those servers see a connection from your IP address, as with any connection.</li>
 <li><strong>License activation and check (Direct edition).</strong> When you activate SysDial Pro, and then about once a day, SysDial contacts our license server at api.sysdial.app. It sends your activation code or license token, a fingerprint of your Mac (a one-way hash of its hardware ID that can't be turned back into the ID; because it's linked to your license, it counts as personal data) and your Mac's model name, such as “MacBook Pro (16-inch, Nov 2023)”, so you can tell your Macs apart. We use this only to count how many Macs use your license and to turn Pro off if a purchase is refunded or a license is revoked. If you're offline, nothing changes. It runs on Cloudflare, with the database in the EU.</li>
+<li><strong>Update check (Direct edition).</strong> About once a day, SysDial asks download.sysdial.app whether a new version is available. The request contains only the SysDial and Sparkle (the update framework) version numbers; no information about you or your Mac is sent. Our server doesn't store anything about this check, not even your IP address. When you install an update, the server counts the download by day, app version and country, like a download from the website. You can turn the check off in Settings → About → Updates → Check for updates automatically. The Mac App Store edition is updated by the App Store.</li>
 <li><strong>Feedback (only if you send it).</strong> When you press “Send” in the feedback form, SysDial sends your message to api.sysdial.app/v1/feedback — see “Feedback” below. Nothing is sent otherwise.</li>
 <li><strong>Anonymous usage counts (Direct edition).</strong> At the first launch and at the end of your free trial, SysDial sends the install ID, the event (first launch or trial end), the edition, the app version and the build number to api.sysdial.app/v1/events — see “Anonymous usage counts” below. You can turn this off in Settings → About → Share anonymous usage counts.</li>
 </ul>
-<p>Apart from the license check, the anonymous usage counts you leave turned on and feedback you choose to send, SysDial doesn't send your readings, history, app names or any other data to us or to anyone else.</p>
+<p>Apart from the license check, the update check, the anonymous usage counts you leave turned on and feedback you choose to send, SysDial doesn't send your readings, history, app names or any other data to us or to anyone else.</p>
 <h2>Permissions SysDial may ask for</h2>
 <ul>
 <li><strong>Notifications:</strong> to show the alerts you turn on. Notifications are created on your Mac.</li>
@@ -147,11 +148,11 @@
 </ul>
 <h2>The sysdial.app website</h2>
 <p>To see how many people visit and which pages they read, the website uses <strong>Cloudflare Web Analytics</strong>. It doesn't use cookies or store anything in your browser, and it doesn't follow you across websites. It records the page you open, the site you came from, your browser and device type, your country and how quickly the page loaded. Cloudflare's privacy policy applies.</p>
-<p>The website is hosted on GitHub Pages. As with any website, GitHub and Cloudflare see your IP address when your browser loads the page. When you download SysDial, our server counts the download by day, app version and country — it doesn't store your IP address. The website has no advertising, no other trackers and no forms.</p>
+<p>The website is hosted on GitHub Pages. As with any website, GitHub and Cloudflare see your IP address when your browser loads the page. When you download SysDial or an update, our server counts the download by day, app version and country — it doesn't store your IP address. The website has no advertising, no other trackers and no forms.</p>
 <h2>Service providers</h2>
 <p>We use a few services to run SysDial. Each processes data only to provide its service to us:</p>
 <ul>
-<li><strong>Cloudflare</strong> — runs the license server and its database (in the EU), the website's domain and Web Analytics.</li>
+<li><strong>Cloudflare</strong> — runs the license server and its database (in the EU), the download and update server, the website's domain and Web Analytics.</li>
 <li><strong>Resend</strong> — sends activation and "manage your Macs" emails (from the EU).</li>
 <li><strong>GitHub</strong> — hosts the website.</li>
 <li><strong>Paddle</strong> — sells SysDial Pro as the merchant of record. For payments Paddle is a separate controller under its own privacy policy.</li>
@@ -173,6 +174,7 @@
 <li><strong>License activation, the daily check and license emails</strong>: to provide SysDial Pro you bought or were given (performance of a contract, GDPR art. 6(1)(b)).</li>
 <li><strong>Website visit statistics and answering support emails</strong>: our legitimate interest in running and improving SysDial (art. 6(1)(f)).</li>
 <li><strong>Anonymous usage counts (Direct edition)</strong>: our legitimate interest in understanding, in totals, how many trials turn into purchases and which app versions perform best, using minimal pseudonymous data with an easy opt-out (art. 6(1)(f)).</li>
+<li><strong>Update checks (Direct edition)</strong>: our legitimate interest in keeping SysDial secure and working, with no personal data sent and an easy opt-out (art. 6(1)(f)).</li>
 </ul>
 <h2>Your rights</h2>
 <p>You can ask us to show you the data we hold about you, correct it, delete it, give it to you in a portable format, or stop or limit using it. Email support@sysdial.app from the address you used to buy, and we'll reply within a month. Deleting your license data turns SysDial Pro off on your Macs.</p>
@@ -188,7 +190,7 @@
 <h2>Children</h2>
 <p>SysDial doesn't knowingly collect any personal data from anyone, including children.</p>
 <h2>Changes to this policy</h2>
-<p>If SysDial starts working differently with data — for example, if we add automatic update checks — we'll update this policy and the effective date above before the change is released.</p>
+<p>If SysDial starts working differently with data, we'll update this policy and the effective date above before the change is released.</p>
 <h2>Who is responsible</h2>
 <p>The controller of your personal data is Oleksandr Hrabar, Poland (NIP 8993044767, VAT EU PL8993044767).
 Email: support@sysdial.app
