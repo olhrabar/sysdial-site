@@ -58,7 +58,7 @@
   <div class="wrap">
 <h1>Privacybeleid van SysDial</h1>
 <p><em>Deze vertaling wordt aangeboden voor het gemak van de lezer; de Engelse versie op <a href="https://sysdial.app/privacy.html">https://sysdial.app/privacy.html</a> is de gezaghebbende tekst.</em></p>
-<p><strong>Ingangsdatum:</strong> 22 november 2026</p>
+<p><strong>Ingangsdatum:</strong> 7 december 2026</p>
 <p>SysDial is een systeemmonitor voor de macOS-menubalk, gemaakt door Oleksandr Hrabar ("wij", "ons"). Dit beleid legt uit wat SysDial doet met informatie op je Mac. Het geldt voor beide edities: SysDial van sysdial.app (Direct) en SysDial uit de Mac App Store. Het geldt ook voor de website sysdial.app.</p>
 <h2>De korte versie</h2>
 <ul>
@@ -66,7 +66,7 @@
 <li>De app heeft geen accounts, geen advertenties, geen analytics van derden en geen tracking. De enige uitzondering zijn de hieronder beschreven anonieme gebruikstellingen (alleen Direct-editie), die je kunt uitzetten.</li>
 <li>De website sysdial.app telt bezoeken met Cloudflare Web Analytics, zonder cookies en zonder je te identificeren.</li>
 <li>Alles wat SysDial meet, blijft op je Mac.</li>
-<li>SysDial maakt slechts een paar netwerkverbindingen, hieronder vermeld. Alleen de licentiecontrole en de anonieme gebruikstellingen in de Direct-editie (de tellingen kun je uitzetten) en – alleen als je ervoor kiest die te sturen – feedback bereiken ons; ze sturen alleen wat daarvoor nodig is.</li>
+<li>SysDial maakt slechts een paar netwerkverbindingen, hieronder vermeld. Alleen de licentiecontrole, de dagelijkse updatecontrole en de anonieme gebruikstellingen in de Direct-editie (de updatecontrole en de tellingen kun je uitzetten) en – alleen als je ervoor kiest die te sturen – feedback bereiken ons; ze sturen alleen wat daarvoor nodig is.</li>
 </ul>
 <h2>Wat SysDial op je Mac uitleest</h2>
 <p>Om zijn metingen te tonen, leest SysDial informatie van macOS terwijl het draait:</p>
@@ -131,10 +131,11 @@
 <li><strong>Publiek IP-adres.</strong> Om je publieke IP-adres te tonen in de kaart Netwerk, vraagt SysDial dit op bij api.ipify.org. Net als elke website die je bezoekt, ziet die dienst je IP-adres op het moment van de aanvraag. Je kunt dit uitschakelen bij Instellingen → Algemeen → Toon publiek IP-adres.</li>
 <li><strong>Controles van internetkwaliteit (SysDial Pro).</strong> Om latentie te meten en storingen te detecteren, opent SysDial korte verbindingen met bekende publieke servers (Cloudflare 1.1.1.1 en Google 8.8.8.8) en zoekt het een willekeurige naam op via je DNS-server. Bij deze controles worden geen gegevens over jou of je Mac verzonden; de beheerders van die servers zien een verbinding vanaf jouw IP-adres, zoals bij elke verbinding.</li>
 <li><strong>Licentieactivering en -controle (Direct-editie).</strong> Wanneer je SysDial Pro activeert, en daarna ongeveer eenmaal per dag, maakt SysDial contact met onze licentieserver op api.sysdial.app. Daarbij worden je activeringscode of licentietoken, een vingerafdruk van je Mac (een eenrichtingshash van de hardware-ID die niet terug te herleiden is naar die ID; omdat deze aan je licentie is gekoppeld, geldt hij als persoonsgegeven) en de modelnaam van je Mac gestuurd, zoals “MacBook Pro (16-inch, Nov 2023)”, zodat je je Macs uit elkaar kunt houden. We gebruiken dit alleen om te tellen hoeveel Macs je licentie gebruiken en om Pro uit te zetten als een aankoop wordt terugbetaald of een licentie wordt ingetrokken. Als je offline bent, verandert er niets. De server draait op Cloudflare, met de database in de EU.</li>
+<li><strong>Updatecontrole (Direct-editie).</strong> Ongeveer eenmaal per dag vraagt SysDial aan download.sysdial.app of er een nieuwe versie beschikbaar is. Het verzoek bevat alleen de versienummers van SysDial en Sparkle (het updateframework); er wordt geen informatie over jou of je Mac verstuurd. Onze server slaat niets over deze controle op, zelfs je IP-adres niet. Wanneer je een update installeert, telt de server de download per dag, appversie en land, net als bij een download van de website. Je kunt de controle uitzetten in Settings → About → Updates → Check for updates automatically. De Mac App Store-editie wordt door de App Store bijgewerkt.</li>
 <li><strong>Feedback (alleen als je die verstuurt).</strong> Wanneer je in het feedbackformulier op “Send” drukt, stuurt SysDial je bericht naar api.sysdial.app/v1/feedback — zie het onderdeel “Feedback” hieronder. Anders wordt er niets verzonden.</li>
 <li><strong>Anonieme gebruikstellingen (Direct-editie).</strong> Bij de eerste start en aan het einde van je gratis proefperiode stuurt SysDial de installatie-ID, de gebeurtenis (eerste start of einde van de proefperiode), de editie, de appversie en het buildnummer naar api.sysdial.app/v1/events — zie “Anonieme gebruikstellingen” hieronder. Je kunt dit uitzetten in Settings → About → Share anonymous usage counts.</li>
 </ul>
-<p>Afgezien van de licentiecontrole, de anonieme gebruikstellingen die je aan laat staan en feedback die je ervoor kiest te sturen, stuurt SysDial je metingen, geschiedenis, app-namen of andere gegevens niet naar ons of naar wie dan ook.</p>
+<p>Afgezien van de licentiecontrole, de updatecontrole, de anonieme gebruikstellingen die je aan laat staan en feedback die je ervoor kiest te sturen, stuurt SysDial je metingen, geschiedenis, app-namen of andere gegevens niet naar ons of naar wie dan ook.</p>
 <h2>Rechten die SysDial kan vragen</h2>
 <ul>
 <li><strong>Meldingen:</strong> om de waarschuwingen te tonen die je inschakelt. Meldingen worden op je Mac gemaakt.</li>
@@ -148,11 +149,11 @@
 </ul>
 <h2>De website sysdial.app</h2>
 <p>Om te zien hoeveel mensen de website bezoeken en welke pagina’s ze lezen, gebruikt die <strong>Cloudflare Web Analytics</strong>. Die gebruikt geen cookies, slaat niets op in je browser en volgt je niet over andere websites. Er wordt vastgelegd welke pagina je opent, van welke site je komt, je browser- en apparaattype, je land en hoe snel de pagina laadde. Het privacybeleid van Cloudflare is van toepassing.</p>
-<p>De website wordt gehost op GitHub Pages. Zoals bij elke website zien GitHub en Cloudflare je IP-adres wanneer je browser de pagina laadt. Wanneer je SysDial downloadt, telt onze server de download per dag, appversie en land – je IP-adres wordt niet opgeslagen. De website heeft geen advertenties, geen andere trackers en geen formulieren.</p>
+<p>De website wordt gehost op GitHub Pages. Zoals bij elke website zien GitHub en Cloudflare je IP-adres wanneer je browser de pagina laadt. Wanneer je SysDial of een update downloadt, telt onze server de download per dag, appversie en land – je IP-adres wordt niet opgeslagen. De website heeft geen advertenties, geen andere trackers en geen formulieren.</p>
 <h2>Dienstverleners</h2>
 <p>We gebruiken een paar diensten om SysDial te laten werken. Elke dienst verwerkt gegevens alleen om ons haar dienst te leveren:</p>
 <ul>
-<li><strong>Cloudflare</strong> — beheert de licentieserver en de database daarvan (in de EU), het domein van de website en Web Analytics.</li>
+<li><strong>Cloudflare</strong> — beheert de licentieserver en de database daarvan (in de EU), de download- en updateserver, het domein van de website en Web Analytics.</li>
 <li><strong>Resend</strong> — verstuurt activeringsmails en mails om “je Macs te beheren” (vanuit de EU).</li>
 <li><strong>GitHub</strong> — host de website.</li>
 <li><strong>Paddle</strong> — verkoopt SysDial Pro als merchant of record. Voor betalingen is Paddle een afzonderlijke verwerkingsverantwoordelijke onder zijn eigen privacybeleid.</li>
@@ -174,6 +175,7 @@
 <li><strong>Licentieactivering, de dagelijkse controle en licentiemails</strong>: om je het SysDial Pro te leveren dat je hebt gekocht of gekregen (uitvoering van een overeenkomst, AVG art. 6, lid 1, onder b).</li>
 <li><strong>Bezoekstatistieken van de website en het beantwoorden van supportmails</strong>: ons gerechtvaardigd belang bij het laten werken en verbeteren van SysDial (art. 6, lid 1, onder f).</li>
 <li><strong>Anonieme gebruikstellingen (Direct-editie)</strong>: ons gerechtvaardigd belang bij inzicht in totalen over hoeveel proefperiodes in een aankoop eindigen en welke appversies het best presteren, met minimale gepseudonimiseerde gegevens en een eenvoudige opt-out (art. 6, lid 1, onder f).</li>
+<li><strong>Updatecontroles (Direct-editie)</strong>: ons gerechtvaardigd belang bij het veilig en werkend houden van SysDial, zonder dat persoonsgegevens worden verstuurd en met een eenvoudige opt-out (art. 6, lid 1, onder f).</li>
 </ul>
 <h2>Je rechten</h2>
 <p>Je kunt ons vragen om je de gegevens te tonen die we over je bewaren, ze te corrigeren, te verwijderen, ze in een overdraagbaar formaat aan je te geven, of het gebruik ervan te stoppen of te beperken. Mail naar support@sysdial.app vanaf het adres waarmee je hebt gekocht, dan antwoorden we binnen een maand. Als je licentiegegevens worden verwijderd, wordt SysDial Pro op je Macs uitgezet.</p>
@@ -189,7 +191,7 @@
 <h2>Kinderen</h2>
 <p>SysDial verzamelt bewust geen persoonsgegevens van wie dan ook, inclusief kinderen.</p>
 <h2>Wijzigingen in dit beleid</h2>
-<p>Als SysDial anders met gegevens begint om te gaan — bijvoorbeeld als we automatische updatecontroles toevoegen — werken we dit beleid en de ingangsdatum hierboven bij vóór de wijziging wordt uitgebracht.</p>
+<p>Als SysDial anders met gegevens gaat omgaan, werken we dit beleid en de ingangsdatum hierboven bij voordat de wijziging wordt uitgebracht.</p>
 <h2>Wie is verantwoordelijk</h2>
 <p>De verwerkingsverantwoordelijke voor je persoonsgegevens is Oleksandr Hrabar, Polen (NIP 8993044767, VAT EU PL8993044767).
 E-mail: support@sysdial.app
