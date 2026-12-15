@@ -66,14 +66,16 @@
 <li>Die App hat keine Konten, keine Werbung, keine Analyse durch Dritte und kein Tracking. Die einzige Ausnahme sind die unten beschriebenen anonymen Nutzungszahlen (nur Direct-Ausgabe), die du ausschalten kannst.</li>
 <li>Die Website sysdial.app zählt Besuche mit Cloudflare Web Analytics – ohne Cookies und ohne dich zu identifizieren.</li>
 <li>Alles, was SysDial misst, bleibt auf deinem Mac.</li>
-<li>SysDial baut nur wenige Netzwerkverbindungen auf, die unten aufgeführt sind. Uns erreichen nur die Lizenzprüfung, die tägliche Update-Prüfung und die anonymen Nutzungszahlen in der Direct-Ausgabe (die Update-Prüfung und die Zahlen kannst du ausschalten) und – nur wenn du es willst – Feedback; sie senden nur das, was dafür nötig ist.</li>
+<li>SysDial baut nur wenige Netzwerkverbindungen auf, die unten aufgeführt sind. Uns erreichen nur die Lizenzprüfung, die tägliche Update-Prüfung, der Download der Standortdatenbank für Connections (höchstens einmal im Monat) und die anonymen Nutzungszahlen in der Direct-Ausgabe (die Update-Prüfung und die Zahlen kannst du ausschalten) und – nur wenn du es willst – Feedback; sie senden nur das, was dafür nötig ist.</li>
 </ul>
 <h2>Was SysDial auf deinem Mac ausliest</h2>
 <p>Um seine Messwerte anzuzeigen, liest SysDial während der Laufzeit Informationen von macOS aus:</p>
 <ul>
 <li>Prozessor-, GPU-, Speicher-, Festplatten-, Akku-, Lüfter- und Temperaturwerte;</li>
 <li>Netzwerkaktivität: aktuelle Geschwindigkeit und übertragene Datenmenge;</li>
-<li>in der Direct-Ausgabe die Namen, die CPU- und Speichernutzung laufender Prozesse und Apps.</li>
+<li>in der Direct-Ausgabe die Namen, die CPU- und Speichernutzung laufender Prozesse und Apps;</li>
+<li>in der Direct-Ausgabe mit SysDial Pro die Netzwerkverbindungen deiner Apps: Remote-Adressen, Ports, Protokolle und die Menge der gesendeten und empfangenen Daten (nicht der Inhalt des Datenverkehrs);</li>
+<li>in der Direct-Ausgabe mit SysDial Pro, wenn du eine App zum Deinstallieren auswählst, die Namen und Größen der Dateien, die sie in deinen Library-Ordnern hinterlassen hat.</li>
 </ul>
 <p>Diese Informationen werden nur verwendet, um sie in SysDial anzuzeigen und die von dir aktivierten Warnungen auszulösen. Sie verlassen deinen Mac nie.</p>
 <h2>Was SysDial auf deinem Mac speichert</h2>
@@ -101,6 +103,11 @@
 <td>Täglich übertragene Daten</td>
 <td>Die Netzwerkübertragungs-Karte</td>
 <td>etwa 13 Monate</td>
+</tr>
+<tr>
+<td>Verbindungsprotokoll (Direct-Ausgabe, SysDial Pro): zu welchen Adressen und Ports sich jede App verbunden hat</td>
+<td>Die Ansicht „Last 24 hours“ in Connections</td>
+<td>24 Stunden. Du kannst es ausschalten oder löschen.</td>
 </tr>
 <tr>
 <td>Einstellungen: Design, Layout, Warnregeln, ignorierte Apps</td>
@@ -132,6 +139,8 @@
 <li><strong>Internetqualitätsprüfungen (SysDial Pro).</strong> Um Latenz zu messen und Ausfälle zu erkennen, öffnet SysDial kurze Verbindungen zu bekannten öffentlichen Servern (Cloudflare 1.1.1.1 und Google 8.8.8.8) und löst über deinen DNS-Server einen zufälligen Namen auf. Bei diesen Prüfungen werden keine Daten über dich oder deinen Mac gesendet; die Betreiber dieser Server sehen – wie bei jeder Verbindung – eine Verbindung von deiner IP-Adresse.</li>
 <li><strong>Lizenzaktivierung und -prüfung (Direct-Ausgabe).</strong> Wenn du SysDial Pro aktivierst und danach etwa einmal am Tag, verbindet sich SysDial mit unserem Lizenzserver unter api.sysdial.app. Dabei werden dein Aktivierungscode oder Lizenz-Token, ein Fingerabdruck deines Macs (ein Einweg-Hash seiner Hardware-ID, der sich nicht in die ID zurückverwandeln lässt; da er mit deiner Lizenz verknüpft ist, gilt er als personenbezogenes Datum) und der Modellname deines Macs gesendet, zum Beispiel „MacBook Pro (16-inch, Nov 2023)“, damit du deine Macs auseinanderhalten kannst. Wir nutzen das nur, um zu zählen, wie viele Macs deine Lizenz verwenden, und um Pro auszuschalten, wenn ein Kauf erstattet oder eine Lizenz widerrufen wird. Bist du offline, ändert sich nichts. Er läuft bei Cloudflare, die Datenbank befindet sich in der EU.</li>
 <li><strong>Update-Prüfung (Direct-Ausgabe).</strong> Etwa einmal am Tag fragt SysDial bei download.sysdial.app an, ob eine neue Version verfügbar ist. Die Anfrage enthält nur die Versionsnummern von SysDial und Sparkle (dem Update-Framework); es werden keine Informationen über dich oder deinen Mac gesendet. Unser Server speichert nichts über diese Prüfung, nicht einmal deine IP-Adresse. Wenn du ein Update installierst, zählt der Server den Download nach Tag, App-Version und Land, wie bei einem Download von der Website. Du kannst die Prüfung in Settings → About → Updates → Check for updates automatically ausschalten. Die Mac-App-Store-Ausgabe wird vom App Store aktualisiert.</li>
+<li><strong>Servernamen (Direct-Ausgabe, SysDial Pro).</strong> Wenn du Connections öffnest, fragt SysDial deinen DNS-Server nach dem Namen jeder Adresse (eine Reverse-DNS-Abfrage), wie es Terminal-Tools tun. Dein DNS-Anbieter sieht diese Abfragen. Du kannst dies unter Einstellungen → Allgemein → Servernamen nachschlagen abschalten.</li>
+<li><strong>Standortdatenbank (Direct-Ausgabe, SysDial Pro).</strong> Wenn du Connections zum ersten Mal öffnest und danach höchstens einmal im Monat, lädt SysDial von download.sysdial.app eine Datenbank mit Ländern und Netzbetreibern herunter. Es werden keine Adressen von deinem Mac gesendet; unser Server speichert nichts über diesen Download, nicht einmal deine IP-Adresse. Länder- und Netzdaten: IP geolocation by <a href="https://db-ip.com" rel="noopener">DB-IP.com</a> (<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>).</li>
 <li><strong>Feedback (nur wenn du es sendest).</strong> Wenn du im Feedback-Formular auf „Send“ klickst, sendet SysDial deine Nachricht an api.sysdial.app/v1/feedback — siehe den Abschnitt „Feedback“ unten. Sonst wird nichts gesendet.</li>
 <li><strong>Anonyme Nutzungszahlen (Direct-Ausgabe).</strong> Beim ersten Start und am Ende deiner kostenlosen Testphase sendet SysDial die Installations-ID, das Ereignis (erster Start oder Ende der Testphase), die Ausgabe, die App-Version und die Build-Nummer an api.sysdial.app/v1/events — siehe „Anonyme Nutzungszahlen“ unten. Du kannst das in Settings → About → Share anonymous usage counts ausschalten.</li>
 </ul>
@@ -139,9 +148,11 @@
 <h2>Berechtigungen, um die SysDial bitten kann</h2>
 <ul>
 <li><strong>Mitteilungen:</strong> um die von dir aktivierten Warnungen anzuzeigen. Mitteilungen werden auf deinem Mac erstellt.</li>
-<li><strong>Finder steuern</strong> (Direct-Ausgabe): nur wenn du unter Speicherplatz auf Papierkorb leeren klickst, damit der Finder den Papierkorb leeren kann.</li>
-<li><strong>Administratorkennwort</strong> (Direct-Ausgabe): nur wenn du den Spotlight-Index zurücksetzt. Das Kennwort wird in einem macOS-Dialog eingegeben; SysDial bekommt es nie zu sehen und speichert es nicht.</li>
+<li><strong>Finder steuern</strong> (Direct-Ausgabe): nur wenn du unter Speicherplatz auf Papierkorb leeren klickst, damit der Finder den Papierkorb leeren kann, oder wenn du eine App deinstallierst, die Dateien in Systemordnern hinterlassen hat, damit der Finder sie in den Papierkorb legen kann.</li>
+<li><strong>Administratorkennwort</strong> (Direct-Ausgabe): nur wenn du den Spotlight-Index zurücksetzt oder eine App deinstallierst, die Dateien in Systemordnern hinterlassen hat. Das Kennwort wird in einem macOS-Dialog eingegeben; SysDial bekommt es nie zu sehen und speichert es nicht.</li>
 </ul>
+<h2>Festplattenvollzugriff (optional)</h2>
+<p>SysDial fragt nie von sich aus nach dem Festplattenvollzugriff. Wenn du eine App deinstallierst, schützt macOS die Datenordner dieser App. Du kannst SysDial unter Systemeinstellungen → Datenschutz &amp; Sicherheit → Festplattenvollzugriff erlauben, damit auch diese Ordner in den Papierkorb gelegt werden können. SysDial nutzt diesen Zugriff nur, um die Dateien der App aufzulisten und zu verschieben, die du deinstallieren willst. Du kannst ihn jederzeit ausschalten.</p>
 <h2>Käufe</h2>
 <ul>
 <li><strong>Mac-App-Store-Ausgabe:</strong> Käufe werden von Apple abgewickelt. Wir erhalten deine Zahlungsdaten nicht. Es gilt die Datenschutzerklärung von Apple.</li>
