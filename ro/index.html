@@ -234,7 +234,7 @@
           </li>
           <li class="step" data-i="6">
             <h3><button type="button" class="step-btn" aria-current="false"><span class="n">07</span><span class="t">Curăță ce este sigur</span></button></h3>
-            <p>Cache-uri de aplicații, jurnale, cache-uri de simulator și cache-uri npm sau Terraform, dimensionate și bifate pentru tine. Elementele ajung în Coșul de gunoi, așa că le poți recupera. Indexul Spotlight poate fi resetat atunci când devine prea mare.</p>
+            <p>Cache-uri de aplicații, jurnale, cache-uri de simulator și cache-uri npm sau Terraform, dimensionate și bifate pentru tine. Elementele ajung în Coșul de gunoi, așa că le poți recupera. Indexul Spotlight poate fi resetat atunci când devine prea mare. SysDial Pro (ediția Direct) poate dezinstala și o aplicație împreună cu fișierele pe care le lasă în urmă.</p>
             <picture>
               <source srcset="../images/app/storage-light.webp" media="(prefers-color-scheme: light)" width="2000" height="1196">
               <img class="step-img" src="../images/app/storage.webp" width="2000" height="1357" loading="lazy" decoding="async" alt="Pagina Stocare din SysDial: elemente sigure de curățat cu dimensiuni, arhive Xcode de revizuit și o resetare a indexului Spotlight">
@@ -455,7 +455,7 @@
     <div class="wrap pv-wrap">
       <div class="pv-copy">
         <h2 data-reveal>Datele tale rămân pe Mac-ul tău</h2>
-        <p data-reveal style="--d:80ms">SysDial nu are conturi, reclame, analize ale unor terți sau urmărire — doar contoare de utilizare anonime pe care le poți dezactiva. Citirile, istoricul și aplicațiile monitorizate sunt stocate doar pe Mac-ul tău. Se conectează online doar pentru cinci lucruri: pentru a-ți arăta adresa IP publică, pe care o poți dezactiva, pentru a verifica calitatea internetului și, în ediția Direct, pentru a-ți verifica licența și a căuta actualizări o dată pe zi și pentru a trimite aceste contoare de utilizare anonime.</p>
+        <p data-reveal style="--d:80ms">SysDial nu are conturi, reclame, analize ale unor terți sau urmărire — doar contoare de utilizare anonime pe care le poți dezactiva. Citirile, istoricul și aplicațiile monitorizate sunt stocate doar pe Mac-ul tău. Se conectează online doar pentru șapte lucruri: pentru a-ți arăta adresa IP publică, pe care o poți dezactiva, pentru a verifica calitatea internetului, pentru a căuta numele serverelor (Pro: DNS invers prin serverul tău DNS), pentru a descărca baza de date de locații (Pro: de la download.sysdial.app, cel mult o dată pe lună) și, în ediția Direct, pentru a-ți verifica licența și a căuta actualizări o dată pe zi și pentru a trimite aceste contoare de utilizare anonime.</p>
         <p data-reveal style="--d:160ms"><a href="privacy.html">Citește politica de confidențialitate</a></p>
       </div>
       <!-- куди SysDial ходить у мережу — звірено з кодом: PublicIP (api.ipify.org), QualityMonitor (1.1.1.1, 8.8.8.8, DNS-перевірка), LicenseAPI (api.sysdial.app, раз на добу, Direct), Updater (download.sysdial.app/appcast.xml, раз на добу, Direct), HistoryStore/WatchStore/TrafficStore -->
@@ -472,9 +472,9 @@
         <ul class="pv-out">
           <li style="--dur:7s;--dl:.6s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>api.ipify.org</b><span>IP-ul tău public, doar cât panoul e deschis: o dată, apoi din nou după 10 minute sau când se schimbă rețeaua. Poate fi dezactivat.</span></div></li>
           <li style="--dur:2.6s;--dl:0s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>1.1.1.1 · 8.8.8.8 <em class="tier pro">Pro</em></b><span>Calitatea internetului la fiecare 30 de secunde: cât durează o conexiune. Nu se trimite nimic despre tine.</span></div></li>
-          <li style="--dur:2.6s;--dl:1.3s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>Serverul tău DNS <em class="tier pro">Pro</em></b><span>O căutare a unui nume aleatoriu la fiecare 30 de secunde, ca să deosebească o defecțiune DNS de o conexiune căzută.</span></div></li>
+          <li style="--dur:2.6s;--dl:1.3s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>Serverul tău DNS <em class="tier pro">Pro</em></b><span>O căutare a unui nume aleatoriu la fiecare 30 de secunde, ca să deosebească o defecțiune DNS de o conexiune căzută. Și numele serverelor, doar cât timp Connections este deschis.</span></div></li>
           <li style="--dur:7s;--dl:2.4s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>api.sysdial.app</b><span>Verificare licență · ediția Direct, o dată pe zi</span></div></li>
-          <li style="--dur:7s;--dl:3.4s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>download.sysdial.app</b><span>Verificare actualizări · ediția Direct, o dată pe zi. Poți dezactiva.</span></div></li>
+          <li style="--dur:7s;--dl:3.4s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>download.sysdial.app</b><span>Verificare actualizări · ediția Direct, o dată pe zi. Poți dezactiva. Baza de date de locații · Pro, cel mult o dată pe lună.</span></div></li>
           <li style="--dur:7s;--dl:4.4s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>api.sysdial.app</b><span>Contoare de utilizare anonime · ediția Direct, la prima pornire și la sfârșitul perioadei de probă. Le poți dezactiva.</span></div></li>
           <li class="pv-no"><i class="pv-line" aria-hidden="true"></i><div class="pv-to"><b>Analize ale unor terți, reclame, conturi</b><span>Niciunul. Nimic altceva nu părăsește Mac-ul tău.</span></div></li>
         </ul>

@@ -66,14 +66,18 @@
 <li>Aplikacija nema računa, oglašavanja, analitike trećih strana niti praćenja. Jedina iznimka su anonimna brojanja korištenja opisana niže (samo Direct inačica), koja možete isključiti.</li>
 <li>Web-stranica sysdial.app broji posjete pomoću usluge Cloudflare Web Analytics, bez kolačića i bez identificiranja vas.</li>
 <li>Sve što SysDial mjeri ostaje na vašem Macu.</li>
-<li>SysDial ostvaruje samo nekoliko mrežnih veza, navedenih niže. Do nas dolaze samo provjera licencije, dnevna provjera ažuriranja i anonimna brojanja korištenja u Direct inačici (provjeru ažuriranja i brojanja možete isključiti) i – samo ako ih odlučite poslati – povratne informacije; šalju samo ono što je za to potrebno.</li>
+<li>SysDial ostvaruje samo nekoliko mrežnih veza, navedenih niže. Do nas dolaze samo provjera licencije, dnevna provjera ažuriranja, preuzimanje baze lokacija za Connections (najviše jednom mjesečno) i anonimna brojanja korištenja u Direct inačici (provjeru ažuriranja i brojanja možete isključiti) i – samo ako ih odlučite poslati – povratne informacije; šalju samo ono što je za to potrebno.</li>
 </ul>
 <h2>Što SysDial čita na vašem Macu</h2>
 <p>Kako bi prikazao svoja očitanja, SysDial dok radi čita informacije iz macOS-a:</p>
 <ul>
 <li>očitanja procesora, GPU-a, memorije, diska, baterije, ventilatora i temperature;</li>
 <li>mrežnu aktivnost: trenutnu brzinu i količinu prenesenih podataka;</li>
-<li>u Direct inačici, nazive, iskorištenost procesora i memorije pokrenutih procesa i aplikacija.</li>
+<li>nazive, vrste i razine baterije vaših povezanih Bluetooth uređaja (na primjer miša, tipkovnice ili slušalica);</li>
+<li>u Direct inačici, nazive, iskorištenost procesora i memorije pokrenutih procesa i aplikacija;</li>
+<li>u Direct inačici, koliko energije troši svaka vaša aplikacija, prema procjeni macOS-a;</li>
+<li>u Direct inačici sa SysDial Pro, mrežne veze vaših aplikacija: udaljene adrese, portove, protokole i količinu poslanih i primljenih podataka (ne i sadržaj prometa);</li>
+<li>u Direct inačici sa SysDial Pro, kada odaberete aplikaciju za deinstalaciju, nazive i veličine datoteka koje je ostavila u vašim mapama Biblioteka.</li>
 </ul>
 <p>Te se informacije koriste isključivo za prikaz unutar SysDiala i za pokretanje upozorenja koja uključite. Nikada ne napuštaju vaš Mac.</p>
 <h2>Što SysDial pohranjuje na vašem Macu</h2>
@@ -88,7 +92,7 @@
 </thead>
 <tbody>
 <tr>
-<td>Povijest sustava (procesor, memorija, mreža, kvaliteta interneta, upozorenja)</td>
+<td>Povijest sustava (procesor, memorija, mreža, kvaliteta interneta, upozorenja; upozorenje može sadržavati naziv Bluetooth uređaja)</td>
 <td>Odjeljak Povijest i grafikoni</td>
 <td>30 dana</td>
 </tr>
@@ -101,6 +105,21 @@
 <td>Podaci preneseni po danu</td>
 <td>Kartica prijenosa mreže</td>
 <td>oko 13 mjeseci</td>
+</tr>
+<tr>
+<td>Zapisnik veza (Direct inačica, SysDial Pro): na koje se adrese i portove povezala svaka aplikacija</td>
+<td>Prikaz „Last 24 hours” u Connections</td>
+<td>24 sata. Možete ga isključiti ili izbrisati.</td>
+</tr>
+<tr>
+<td>Poslana Bluetooth upozorenja (SysDial Pro): jednosmjerni otisak adrese svakog uređaja, kako biste dobili jedno upozorenje o niskoj bateriji po punjenju</td>
+<td>Upozorenja o niskoj bateriji</td>
+<td>Dok se uređaj ne napuni</td>
+</tr>
+<tr>
+<td>Povijest energije (Direct inačica, SysDial Pro): energija koju troši svaka aplikacija, na bateriji i na adapteru za napajanje</td>
+<td>Povijest → „Energy” i kartica „Battery”</td>
+<td>7 dana</td>
 </tr>
 <tr>
 <td>Postavke: tema, raspored, pravila upozorenja, zanemarene aplikacije</td>
@@ -132,6 +151,8 @@
 <li><strong>Provjere kvalitete interneta (SysDial Pro).</strong> Kako bi izmjerio latenciju i otkrio prekide, SysDial otvara kratke veze prema poznatim javnim poslužiteljima (Cloudflare 1.1.1.1 i Google 8.8.8.8) te putem vašeg DNS poslužitelja traži nasumično ime. Tijekom tih provjera ne šalju se nikakvi podaci o vama ili vašem Macu; operateri tih poslužitelja vide vezu s vaše IP adrese, kao i kod svake druge veze.</li>
 <li><strong>Aktivacija i provjera licencije (Direct inačica).</strong> Kada aktivirate SysDial Pro, a zatim otprilike jednom dnevno, SysDial se spaja na naš licencni poslužitelj na adresi api.sysdial.app. Šalje vaš aktivacijski kod ili licencni token, otisak vašeg Maca (jednosmjerni hash njegova hardverskog ID-a koji se ne može pretvoriti natrag u taj ID; budući da je povezan s vašom licencijom, smatra se osobnim podatkom) i naziv modela vašeg Maca, na primjer „MacBook Pro (16-inch, Nov 2023)“, kako biste mogli razlikovati svoje Macove. To koristimo samo za brojanje koliko Macova koristi vašu licenciju i za isključivanje Pro ako se novac za kupnju vrati ili se licencija opozove. Ako ste izvan mreže, ništa se ne mijenja. Radi na Cloudflareu, a baza podataka nalazi se u EU.</li>
 <li><strong>Provjera ažuriranja (Direct inačica).</strong> Otprilike jednom dnevno SysDial pita poslužitelj download.sysdial.app postoji li nova verzija. Zahtjev sadrži samo brojeve verzija SysDiala i Sparkla (okvira za ažuriranje); ne šalju se nikakve informacije o vama ni o vašem Macu. Naš poslužitelj ne sprema ništa o ovoj provjeri, pa ni vašu IP adresu. Kada instalirate ažuriranje, poslužitelj broji preuzimanje po danu, verziji aplikacije i državi, kao i preuzimanje s web-stranice. Provjeru možete isključiti u Settings → About → Updates → Check for updates automatically. Mac App Store inačicu ažurira App Store.</li>
+<li><strong>Nazivi poslužitelja (Direct inačica, SysDial Pro).</strong> Kada otvorite Connections, SysDial pita vaš DNS poslužitelj za naziv svake adrese (obrnuti DNS upit), kao i alati u Terminalu. Vaš DNS pružatelj vidi te upite. To možete isključiti u Postavkama → Opće → Traži nazive poslužitelja.</li>
+<li><strong>Baza lokacija (Direct inačica, SysDial Pro).</strong> Kada prvi put otvorite Connections, a zatim najviše jednom mjesečno, SysDial s download.sysdial.app preuzima bazu država i vlasnika mreža. S vašeg Maca se ne šalju nikakve adrese; naš poslužitelj ne sprema ništa o ovom preuzimanju, pa ni vašu IP adresu. Podaci o državi i mreži: IP geolocation by <a href="https://db-ip.com" rel="noopener">DB-IP.com</a> (<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>).</li>
 <li><strong>Povratne informacije (samo ako ih pošaljete).</strong> Kad u obrascu za povratne informacije pritisnete „Send”, SysDial šalje vašu poruku na api.sysdial.app/v1/feedback — vidi odjeljak „Povratne informacije” niže. Inače se ništa ne šalje.</li>
 <li><strong>Anonimna brojanja korištenja (Direct inačica).</strong> Pri prvom pokretanju i na kraju besplatnog probnog razdoblja SysDial šalje ID instalacije, događaj (prvo pokretanje ili kraj probnog razdoblja), inačicu, verziju aplikacije i broj builda na api.sysdial.app/v1/events — vidi odjeljak „Anonimna brojanja korištenja” niže. To možete isključiti u Settings → About → Share anonymous usage counts.</li>
 </ul>
@@ -139,9 +160,11 @@
 <h2>Dozvole koje SysDial može zatražiti</h2>
 <ul>
 <li><strong>Obavijesti:</strong> za prikaz upozorenja koja uključite. Obavijesti se stvaraju na vašem Macu.</li>
-<li><strong>Upravljanje Finderom</strong> (Direct inačica): samo kada u Pohrani kliknete Isprazni Koš, kako bi Finder mogao isprazniti Koš.</li>
-<li><strong>Administratorska lozinka</strong> (Direct inačica): samo kada ponovno postavite Spotlight indeks. Lozinka se unosi u dijaloškom okviru macOS-a; SysDial je nikada ne vidi niti pohranjuje.</li>
+<li><strong>Upravljanje Finderom</strong> (Direct inačica): samo kada u Pohrani kliknete Isprazni Koš, kako bi Finder mogao isprazniti Koš, ili kada deinstalirate aplikaciju koja je ostavila datoteke u sistemskim mapama, kako bi ih Finder mogao premjestiti u Koš.</li>
+<li><strong>Administratorska lozinka</strong> (Direct inačica): samo kada ponovno postavite Spotlight indeks ili deinstalirate aplikaciju koja je ostavila datoteke u sistemskim mapama. Lozinka se unosi u dijaloškom okviru macOS-a; SysDial je nikada ne vidi niti pohranjuje.</li>
 </ul>
+<h2>Potpuni pristup disku (neobavezno)</h2>
+<p>SysDial nikada sam ne traži potpuni pristup disku. Kada deinstalirate aplikaciju, macOS štiti mape s podacima te aplikacije. SysDial možete dopustiti u Postavke sustava → Privatnost i sigurnost → Potpuni pristup disku kako bi se i te mape mogle premjestiti u Koš. SysDial taj pristup koristi samo za popis i premještanje datoteka aplikacije koju odaberete za deinstalaciju. Možete ga isključiti u bilo kojem trenutku.</p>
 <h2>Kupnje</h2>
 <ul>
 <li><strong>Mac App Store inačica:</strong> kupnje obrađuje Apple. Ne primamo podatke o vašem plaćanju. Primjenjuju se Appleova pravila privatnosti.</li>

@@ -234,7 +234,7 @@
           </li>
           <li class="step" data-i="6">
             <h3><button type="button" class="step-btn" aria-current="false"><span class="n">07</span><span class="t">Očistite ono što je sigurno</span></button></h3>
-            <p>Predmemorije aplikacija, zapisnici, predmemorije simulatora te npm ili Terraform predmemorije, s veličinama i već označene za vas. Stavke odlaze u Koš, pa ih možete vratiti. Spotlight indeks se može ponovno postaviti kada postane prevelik.</p>
+            <p>Predmemorije aplikacija, zapisnici, predmemorije simulatora te npm ili Terraform predmemorije, s veličinama i već označene za vas. Stavke odlaze u Koš, pa ih možete vratiti. Spotlight indeks se može ponovno postaviti kada postane prevelik. SysDial Pro (Direct inačica) može i deinstalirati aplikaciju zajedno s datotekama koje ostavlja iza sebe.</p>
             <picture>
               <source srcset="../images/app/storage-light.webp" media="(prefers-color-scheme: light)" width="2000" height="1196">
               <img class="step-img" src="../images/app/storage.webp" width="2000" height="1357" loading="lazy" decoding="async" alt="Stranica Pohrana u SysDialu: stavke sigurne za brisanje s veličinama, Xcode arhive za pregled i ponovno postavljanje Spotlight indeksa">
@@ -455,7 +455,7 @@
     <div class="wrap pv-wrap">
       <div class="pv-copy">
         <h2 data-reveal>Vaši podaci ostaju na vašem Macu</h2>
-        <p data-reveal style="--d:80ms">SysDial nema računa, oglasa, analitike trećih strana niti praćenja — samo anonimna brojanja korištenja koja možete isključiti. Očitanja, povijest i aplikacije koje pratite pohranjuju se isključivo na vašem Macu. Na internet izlazi zbog pet stvari: za prikaz vaše javne IP adrese, što možete isključiti, za provjeru kvalitete interneta i, u Direct inačici, za provjeru vaše licencije i traženje ažuriranja jednom dnevno te slanje tih anonimnih brojanja korištenja.</p>
+        <p data-reveal style="--d:80ms">SysDial nema računa, oglasa, analitike trećih strana niti praćenja — samo anonimna brojanja korištenja koja možete isključiti. Očitanja, povijest i aplikacije koje pratite pohranjuju se isključivo na vašem Macu. Na internet izlazi zbog sedam stvari: za prikaz vaše javne IP adrese, što možete isključiti, za provjeru kvalitete interneta, za traženje naziva poslužitelja (Pro: obrnuti DNS upit preko vašeg DNS poslužitelja), za preuzimanje baze lokacija (Pro: s download.sysdial.app, najviše jednom mjesečno) i, u Direct inačici, za provjeru vaše licencije i traženje ažuriranja jednom dnevno te slanje tih anonimnih brojanja korištenja.</p>
         <p data-reveal style="--d:160ms"><a href="privacy.html">Pročitajte pravila privatnosti</a></p>
       </div>
       <!-- куди SysDial ходить у мережу — звірено з кодом: PublicIP (api.ipify.org), QualityMonitor (1.1.1.1, 8.8.8.8, DNS-перевірка), LicenseAPI (api.sysdial.app, раз на добу, Direct), Updater (download.sysdial.app/appcast.xml, раз на добу, Direct), HistoryStore/WatchStore/TrafficStore -->
@@ -472,9 +472,9 @@
         <ul class="pv-out">
           <li style="--dur:7s;--dl:.6s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>api.ipify.org</b><span>Vaša javna IP adresa, samo dok je panel otvoren: jednom, pa ponovno nakon 10 minuta ili kad se mreža promijeni. Može se isključiti.</span></div></li>
           <li style="--dur:2.6s;--dl:0s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>1.1.1.1 · 8.8.8.8 <em class="tier pro">Pro</em></b><span>Kvaliteta interneta svakih 30 sekundi: koliko traje uspostava veze. Ništa o vama se ne šalje.</span></div></li>
-          <li style="--dur:2.6s;--dl:1.3s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>Vaš DNS poslužitelj <em class="tier pro">Pro</em></b><span>Jedan upit za nasumično ime svakih 30 sekundi, kako bi se kvar DNS-a razlikovao od prekinute veze.</span></div></li>
+          <li style="--dur:2.6s;--dl:1.3s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>Vaš DNS poslužitelj <em class="tier pro">Pro</em></b><span>Jedan upit za nasumično ime svakih 30 sekundi, kako bi se kvar DNS-a razlikovao od prekinute veze. Također nazivi poslužitelja, samo dok je Connections otvoren.</span></div></li>
           <li style="--dur:7s;--dl:2.4s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>api.sysdial.app</b><span>Provjera licencije · Direct inačica, jednom dnevno</span></div></li>
-          <li style="--dur:7s;--dl:3.4s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>download.sysdial.app</b><span>Provjera ažuriranja · Direct inačica, jednom dnevno. Možete je isključiti.</span></div></li>
+          <li style="--dur:7s;--dl:3.4s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>download.sysdial.app</b><span>Provjera ažuriranja · Direct inačica, jednom dnevno. Možete je isključiti. Baza lokacija · Pro, najviše jednom mjesečno.</span></div></li>
           <li style="--dur:7s;--dl:4.4s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>api.sysdial.app</b><span>Anonimna brojanja korištenja · Direct inačica, pri prvom pokretanju i na kraju probnog razdoblja. Možete ih isključiti.</span></div></li>
           <li class="pv-no"><i class="pv-line" aria-hidden="true"></i><div class="pv-to"><b>Analitika trećih strana, oglasi, računi</b><span>Ništa od toga. Ništa drugo ne napušta vaš Mac.</span></div></li>
         </ul>

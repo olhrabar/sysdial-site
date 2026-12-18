@@ -66,14 +66,18 @@
 <li>Aplikácia nemá žiadne účty, žiadnu reklamu, analytiku tretích strán ani sledovanie. Jedinou výnimkou sú anonymné počty použitia opísané nižšie (len edícia Direct), ktoré môžete vypnúť.</li>
 <li>Web sysdial.app počíta návštevy pomocou Cloudflare Web Analytics – bez cookies a bez vašej identifikácie.</li>
 <li>Všetko, čo SysDial meria, zostáva vo vašom Macu.</li>
-<li>SysDial vytvára len niekoľko sieťových pripojení, uvedených nižšie. K nám sa dostane len kontrola licencie, denná kontrola aktualizácií a anonymné počty použitia v edícii Direct (kontrolu aktualizácií aj počty môžete vypnúť) a – iba ak sa rozhodnete ju odoslať – spätná väzba; odosielajú len to, čo je na to potrebné.</li>
+<li>SysDial vytvára len niekoľko sieťových pripojení, uvedených nižšie. K nám sa dostane len kontrola licencie, denná kontrola aktualizácií, stiahnutie databázy polôh pre Connections (najviac raz mesačne) a anonymné počty použitia v edícii Direct (kontrolu aktualizácií aj počty môžete vypnúť) a – iba ak sa rozhodnete ju odoslať – spätná väzba; odosielajú len to, čo je na to potrebné.</li>
 </ul>
 <h2>Čo SysDial číta vo vašom Macu</h2>
 <p>Aby mohol zobrazovať namerané hodnoty, SysDial počas behu číta informácie zo systému macOS:</p>
 <ul>
 <li>hodnoty procesora, GPU, pamäte, disku, batérie, ventilátorov a teploty;</li>
 <li>sieťovú aktivitu: aktuálnu rýchlosť a množstvo prenesených dát;</li>
-<li>v edícii Direct názvy, využitie procesora a pamäte bežiacich procesov a appiek.</li>
+<li>názvy, typy a úrovne nabitia pripojených zariadení Bluetooth (napríklad myši, klávesnice alebo slúchadiel);</li>
+<li>v edícii Direct názvy, využitie procesora a pamäte bežiacich procesov a appiek;</li>
+<li>v edícii Direct, koľko energie spotrebúva každá z vašich appiek podľa odhadu macOS;</li>
+<li>v edícii Direct so SysDial Pro sieťové spojenia vašich appiek: vzdialené adresy, porty, protokoly a množstvo odoslaných a prijatých dát (nie obsah prevádzky);</li>
+<li>v edícii Direct so SysDial Pro, keď vyberiete appku na odinštalovanie, názvy a veľkosti súborov, ktoré zanechala vo vašich priečinkoch Knižnica.</li>
 </ul>
 <p>Tieto informácie sa používajú iba na ich zobrazenie v SysDiale a na spustenie upozornení, ktoré zapnete. Nikdy neopustia váš Mac.</p>
 <h2>Čo SysDial ukladá vo vašom Macu</h2>
@@ -88,7 +92,7 @@
 </thead>
 <tbody>
 <tr>
-<td>História systému (procesor, pamäť, sieť, kvalita internetu, upozornenia)</td>
+<td>História systému (procesor, pamäť, sieť, kvalita internetu, upozornenia; upozornenie môže obsahovať názov zariadenia Bluetooth)</td>
 <td>Sekcia História a grafy</td>
 <td>30 dní</td>
 </tr>
@@ -101,6 +105,21 @@
 <td>Dáta prenesené za deň</td>
 <td>Karta Prenos dát siete</td>
 <td>približne 13 mesiacov</td>
+</tr>
+<tr>
+<td>Protokol spojení (edícia Direct, SysDial Pro): na ktoré adresy a porty sa každá appka pripojila</td>
+<td>Zobrazenie „Last 24 hours“ v Connections</td>
+<td>24 hodín. Môžete ho vypnúť alebo vymazať.</td>
+</tr>
+<tr>
+<td>Odoslané upozornenia Bluetooth (SysDial Pro): jednosmerný odtlačok adresy každého zariadenia, aby ste na jedno nabitie dostali len jedno upozornenie na slabú batériu</td>
+<td>Upozornenia na slabú batériu</td>
+<td>Kým sa zariadenie nenabije</td>
+</tr>
+<tr>
+<td>História energie (edícia Direct, SysDial Pro): energia spotrebovaná každou appkou, na batérii aj na napájacom adaptéri</td>
+<td>História → „Energy“ a karta „Battery“</td>
+<td>7 dní</td>
 </tr>
 <tr>
 <td>Nastavenia: motív, rozloženie, pravidlá upozornení, ignorované appky</td>
@@ -132,6 +151,8 @@
 <li><strong>Kontroly kvality internetu (SysDial Pro).</strong> Na meranie latencie a zistenie výpadkov SysDial otvára krátke pripojenia k známym verejným serverom (Cloudflare 1.1.1.1 a Google 8.8.8.8) a cez váš DNS server vyhľadá náhodný názov. Pri týchto kontrolách sa neposielajú žiadne dáta o vás ani o vašom Macu; prevádzkovatelia týchto serverov vidia pripojenie z vašej IP adresy, tak ako pri každom pripojení.</li>
 <li><strong>Aktivácia a kontrola licencie (edícia Direct).</strong> Keď aktivujete SysDial Pro a potom približne raz denne, SysDial kontaktuje náš licenčný server na adrese api.sysdial.app. Odosiela váš aktivačný kód alebo licenčný token, odtlačok vášho Macu (jednosmerný hash jeho hardvérového ID, ktorý sa nedá previesť späť na toto ID; keďže je prepojený s vašou licenciou, považuje sa za osobný údaj) a názov modelu vášho Macu, napríklad „MacBook Pro (16-inch, Nov 2023)“, aby ste svoje Macy vedeli rozlíšiť. Používame to len na započítanie, koľko Macov vašu licenciu používa, a na vypnutie Pro, ak sa za nákup vrátia peniaze alebo sa licencia zruší. Ak ste offline, nič sa nemení. Beží na Cloudflare a databáza je v EÚ.</li>
 <li><strong>Kontrola aktualizácií (edícia Direct).</strong> Približne raz denne sa SysDial opýta servera download.sysdial.app, či je k dispozícii nová verzia. Požiadavka obsahuje iba čísla verzií SysDial a Sparkle (aktualizačného frameworku); žiadne informácie o vás ani o vašom Macu sa neodosielajú. Náš server o tejto kontrole nič neukladá, ani vašu IP adresu. Keď aktualizáciu nainštalujete, server sťahovanie započíta podľa dňa, verzie aplikácie a krajiny, rovnako ako sťahovanie z webu. Kontrolu môžete vypnúť v Settings → About → Updates → Check for updates automatically. Edíciu Mac App Store aktualizuje App Store.</li>
+<li><strong>Názvy serverov (edícia Direct, SysDial Pro).</strong> Keď otvoríte Connections, SysDial sa vášho DNS servera opýta na názov každej adresy (spätný DNS dopyt), tak ako nástroje v Termináli. Váš poskytovateľ DNS tieto dopyty vidí. Môžete to vypnúť v Nastaveniach → Všeobecné → Vyhľadať názvy serverov.</li>
+<li><strong>Databáza polôh (edícia Direct, SysDial Pro).</strong> Keď Connections otvoríte prvýkrát a potom najviac raz mesačne, SysDial stiahne z download.sysdial.app databázu krajín a vlastníkov sietí. Z vášho Macu sa neodosielajú žiadne adresy; náš server o tomto sťahovaní nič neukladá, ani vašu IP adresu. Údaje o krajine a sieti: IP geolocation by <a href="https://db-ip.com" rel="noopener">DB-IP.com</a> (<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>).</li>
 <li><strong>Spätná väzba (iba ak ju odošlete).</strong> Keď vo formulári spätnej väzby stlačíte „Send“, SysDial odošle vašu správu na api.sysdial.app/v1/feedback — pozri časť „Spätná väzba“ nižšie. Inak sa nič neodosiela.</li>
 <li><strong>Anonymné počty použitia (edícia Direct).</strong> Pri prvom spustení a na konci bezplatnej skúšobnej doby SysDial odošle ID inštalácie, udalosť (prvé spustenie alebo koniec skúšobnej doby), edíciu, verziu aplikácie a číslo zostavenia na api.sysdial.app/v1/events — pozri časť „Anonymné počty použitia“ nižšie. Môžete ich vypnúť v Settings → About → Share anonymous usage counts.</li>
 </ul>
@@ -139,9 +160,11 @@
 <h2>Oprávnenia, o ktoré môže SysDial požiadať</h2>
 <ul>
 <li><strong>Upozornenia (notifikácie):</strong> na zobrazenie upozornení, ktoré zapnete. Notifikácie sa vytvárajú vo vašom Macu.</li>
-<li><strong>Ovládanie Finderu</strong> (edícia Direct): iba keď kliknete na Vyprázdniť Kôš v Úložisku, aby mohol Finder vyprázdniť Kôš.</li>
-<li><strong>Heslo správcu</strong> (edícia Direct): iba pri resetovaní indexu Spotlight. Heslo sa zadáva v dialógovom okne macOS; SysDial ho nikdy nevidí ani neukladá.</li>
+<li><strong>Ovládanie Finderu</strong> (edícia Direct): iba keď kliknete na Vyprázdniť Kôš v Úložisku, aby mohol Finder vyprázdniť Kôš, alebo keď odinštalujete appku, ktorá zanechala súbory v systémových priečinkoch, aby ich Finder mohol presunúť do Koša.</li>
+<li><strong>Heslo správcu</strong> (edícia Direct): iba pri resetovaní indexu Spotlight alebo pri odinštalovaní appky, ktorá zanechala súbory v systémových priečinkoch. Heslo sa zadáva v dialógovom okne macOS; SysDial ho nikdy nevidí ani neukladá.</li>
 </ul>
+<h2>Úplný prístup k disku (voliteľné)</h2>
+<p>SysDial o úplný prístup k disku nikdy nežiada sám od seba. Keď odinštalujete appku, macOS chráni dátové priečinky tejto appky. SysDial môžete povoliť v Systémové nastavenia → Súkromie a zabezpečenie → Úplný prístup k disku, aby sa dali do Koša presunúť aj tieto priečinky. SysDial tento prístup používa len na zobrazenie a presun súborov appky, ktorú sa rozhodnete odinštalovať. Môžete ho kedykoľvek vypnúť.</p>
 <h2>Nákupy</h2>
 <ul>
 <li><strong>Edícia Mac App Store:</strong> nákupy spracúva Apple. Nedostávame vaše platobné údaje. Platia zásady ochrany osobných údajov Apple.</li>

@@ -234,7 +234,7 @@
           </li>
           <li class="step" data-i="6">
             <h3><button type="button" class="step-btn" aria-current="false"><span class="n">07</span><span class="t">Bereinigen, was sicher ist</span></button></h3>
-            <p>App-Caches, Protokolle, Simulator-Caches sowie npm- oder Terraform-Caches, mit Größe angezeigt und für dich vorausgewählt. Elemente wandern in den Papierkorb, du kannst sie also zurückholen. Der Spotlight-Index lässt sich zurücksetzen, wenn er zu groß wird.</p>
+            <p>App-Caches, Protokolle, Simulator-Caches sowie npm- oder Terraform-Caches, mit Größe angezeigt und für dich vorausgewählt. Elemente wandern in den Papierkorb, du kannst sie also zurückholen. Der Spotlight-Index lässt sich zurücksetzen, wenn er zu groß wird. SysDial Pro (Direct-Ausgabe) kann auch Apps samt den Dateien deinstallieren, die sie hinterlassen.</p>
             <picture>
               <source srcset="../images/app/storage-light.webp" media="(prefers-color-scheme: light)" width="2000" height="1196">
               <img class="step-img" src="../images/app/storage.webp" width="2000" height="1357" loading="lazy" decoding="async" alt="Die SysDial-Speicherplatzseite: sicher zu bereinigende Elemente mit Größenangabe, zu prüfende Xcode-Archive und ein Zurücksetzen des Spotlight-Index">
@@ -455,7 +455,7 @@
     <div class="wrap pv-wrap">
       <div class="pv-copy">
         <h2 data-reveal>Deine Daten bleiben auf deinem Mac</h2>
-        <p data-reveal style="--d:80ms">SysDial hat keine Konten, keine Werbung, keine Analyse durch Dritte und kein Tracking – nur anonyme Nutzungszahlen, die du ausschalten kannst. Messwerte, Verlauf und die von dir beobachteten Apps werden ausschließlich auf deinem Mac gespeichert. Online geht es nur für fünf Dinge: um deine öffentliche IP-Adresse anzuzeigen, was du abschalten kannst, um die Internetqualität zu prüfen und, in der Direct-Ausgabe, um einmal am Tag deine Lizenz zu überprüfen und nach Updates zu suchen sowie diese anonymen Nutzungszahlen zu senden.</p>
+        <p data-reveal style="--d:80ms">SysDial hat keine Konten, keine Werbung, keine Analyse durch Dritte und kein Tracking – nur anonyme Nutzungszahlen, die du ausschalten kannst. Messwerte, Verlauf und die von dir beobachteten Apps werden ausschließlich auf deinem Mac gespeichert. Online geht es nur für sieben Dinge: um deine öffentliche IP-Adresse anzuzeigen, was du abschalten kannst, um die Internetqualität zu prüfen, um Servernamen nachzuschlagen (Pro: Reverse-DNS über deinen DNS-Server), um die Standortdatenbank herunterzuladen (Pro: von download.sysdial.app, höchstens einmal im Monat) und, in der Direct-Ausgabe, um einmal am Tag deine Lizenz zu überprüfen und nach Updates zu suchen sowie diese anonymen Nutzungszahlen zu senden.</p>
         <p data-reveal style="--d:160ms"><a href="privacy.html">Datenschutzerklärung lesen</a></p>
       </div>
       <!-- куди SysDial ходить у мережу — звірено з кодом: PublicIP (api.ipify.org), QualityMonitor (1.1.1.1, 8.8.8.8, DNS-перевірка), LicenseAPI (api.sysdial.app, раз на добу, Direct), Updater (download.sysdial.app/appcast.xml, раз на добу, Direct), HistoryStore/WatchStore/TrafficStore -->
@@ -472,9 +472,9 @@
         <ul class="pv-out">
           <li style="--dur:7s;--dl:.6s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>api.ipify.org</b><span>Deine öffentliche IP, nur bei geöffnetem Panel: einmal, dann wieder nach 10 Minuten oder wenn sich dein Netzwerk ändert. Abschaltbar.</span></div></li>
           <li style="--dur:2.6s;--dl:0s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>1.1.1.1 · 8.8.8.8 <em class="tier pro">Pro</em></b><span>Internetqualität alle 30 Sekunden: wie lange ein Verbindungsaufbau dauert. Nichts über dich wird gesendet.</span></div></li>
-          <li style="--dur:2.6s;--dl:1.3s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>Dein DNS-Server <em class="tier pro">Pro</em></b><span>Alle 30 Sekunden eine Abfrage eines zufälligen Namens, um einen DNS-Ausfall von einer toten Verbindung zu unterscheiden.</span></div></li>
+          <li style="--dur:2.6s;--dl:1.3s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>Dein DNS-Server <em class="tier pro">Pro</em></b><span>Alle 30 Sekunden eine Abfrage eines zufälligen Namens, um einen DNS-Ausfall von einer toten Verbindung zu unterscheiden. Dazu Servernamen, nur solange Connections geöffnet ist.</span></div></li>
           <li style="--dur:7s;--dl:2.4s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>api.sysdial.app</b><span>Lizenzprüfung · Direct-Ausgabe, einmal am Tag</span></div></li>
-          <li style="--dur:7s;--dl:3.4s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>download.sysdial.app</b><span>Update-Prüfung · Direct-Ausgabe, einmal am Tag. Du kannst sie ausschalten.</span></div></li>
+          <li style="--dur:7s;--dl:3.4s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>download.sysdial.app</b><span>Update-Prüfung · Direct-Ausgabe, einmal am Tag. Du kannst sie ausschalten. Standortdatenbank · Pro, höchstens einmal im Monat.</span></div></li>
           <li style="--dur:7s;--dl:4.4s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>api.sysdial.app</b><span>Anonyme Nutzungszahlen · Direct-Ausgabe, beim ersten Start und am Ende der Testphase. Du kannst sie ausschalten.</span></div></li>
           <li class="pv-no"><i class="pv-line" aria-hidden="true"></i><div class="pv-to"><b>Analyse durch Dritte, Werbung, Konten</b><span>Nichts davon. Sonst verlässt nichts deinen Mac.</span></div></li>
         </ul>

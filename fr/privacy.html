@@ -66,14 +66,18 @@
 <li>L’app n’a ni comptes, ni publicité, ni analytique tierce, ni pistage. La seule exception est les compteurs d’usage anonymes décrits ci-dessous (édition Direct uniquement), que vous pouvez désactiver.</li>
 <li>Le site sysdial.app compte les visites avec Cloudflare Web Analytics, sans cookies et sans vous identifier.</li>
 <li>Tout ce que SysDial mesure reste sur votre Mac.</li>
-<li>SysDial n’établit que quelques connexions réseau, listées ci-dessous. Seules nous atteignent la vérification de licence, la vérification quotidienne des mises à jour et les compteurs d’usage anonymes de l’édition Direct (vous pouvez désactiver la vérification des mises à jour et les compteurs) et, uniquement si vous choisissez de l’envoyer, un retour ; elles n’envoient que ce qui est nécessaire pour cela.</li>
+<li>SysDial n’établit que quelques connexions réseau, listées ci-dessous. Seules nous atteignent la vérification de licence, la vérification quotidienne des mises à jour, le téléchargement de la base de données de localisation pour Connections (au plus une fois par mois) et les compteurs d’usage anonymes de l’édition Direct (vous pouvez désactiver la vérification des mises à jour et les compteurs) et, uniquement si vous choisissez de l’envoyer, un retour ; elles n’envoient que ce qui est nécessaire pour cela.</li>
 </ul>
 <h2>Ce que SysDial lit sur votre Mac</h2>
 <p>Pour afficher ses mesures, SysDial lit des informations depuis macOS pendant son fonctionnement :</p>
 <ul>
 <li>les mesures de processeur, GPU, mémoire, disque, batterie, ventilateurs et température ;</li>
 <li>l’activité réseau : la vitesse actuelle et la quantité de données transférées ;</li>
-<li>dans l’édition Direct, les noms, l’utilisation du CPU et de la mémoire des processus et applications en cours d’exécution.</li>
+<li>les noms, types et niveaux de batterie de vos appareils Bluetooth connectés (par exemple une souris, un clavier ou un casque) ;</li>
+<li>dans l’édition Direct, les noms, l’utilisation du CPU et de la mémoire des processus et applications en cours d’exécution ;</li>
+<li>dans l’édition Direct, l’énergie utilisée par chacune de vos applications, telle qu’estimée par macOS ;</li>
+<li>dans l’édition Direct avec SysDial Pro, les connexions réseau de vos applications : adresses distantes, ports, protocoles et quantité de données envoyées et reçues (pas le contenu du trafic) ;</li>
+<li>dans l’édition Direct avec SysDial Pro, lorsque vous choisissez une application à désinstaller, les noms et les tailles des fichiers qu’elle a laissés dans vos dossiers Bibliothèque.</li>
 </ul>
 <p>Ces informations ne servent qu’à les afficher dans SysDial et à déclencher les alertes que vous activez. Elles ne quittent jamais votre Mac.</p>
 <h2>Ce que SysDial stocke sur votre Mac</h2>
@@ -88,7 +92,7 @@
 </thead>
 <tbody>
 <tr>
-<td>Historique système (CPU, mémoire, réseau, qualité Internet, alertes)</td>
+<td>Historique système (CPU, mémoire, réseau, qualité Internet, alertes ; une alerte peut inclure le nom d’un appareil Bluetooth)</td>
 <td>La section Historique et ses graphiques</td>
 <td>30 jours</td>
 </tr>
@@ -101,6 +105,21 @@
 <td>Données transférées par jour</td>
 <td>La fiche Transfert réseau</td>
 <td>environ 13 mois</td>
+</tr>
+<tr>
+<td>Journal des connexions (édition Direct, SysDial Pro) : les adresses et ports auxquels chaque application s’est connectée</td>
+<td>La vue « Last 24 hours » dans Connections</td>
+<td>24 heures. Vous pouvez le désactiver ou l’effacer.</td>
+</tr>
+<tr>
+<td>Alertes Bluetooth envoyées (SysDial Pro) : une empreinte à sens unique de l’adresse de chaque appareil, pour que vous receviez une seule alerte de batterie faible par charge</td>
+<td>Les alertes de batterie faible</td>
+<td>Jusqu’à ce que l’appareil soit chargé</td>
+</tr>
+<tr>
+<td>Historique d’énergie (édition Direct, SysDial Pro) : l’énergie utilisée par chaque application, sur batterie et sur l’adaptateur secteur</td>
+<td>Historique → « Energy » et la fiche « Battery »</td>
+<td>7 jours</td>
 </tr>
 <tr>
 <td>Réglages : thème, disposition, règles d’alerte, applications ignorées</td>
@@ -132,6 +151,8 @@
 <li><strong>Vérifications de la qualité Internet (SysDial Pro).</strong> Pour mesurer la latence et détecter les pannes, SysDial ouvre de courtes connexions vers des serveurs publics bien connus (Cloudflare 1.1.1.1 et Google 8.8.8.8) et recherche un nom aléatoire via votre serveur DNS. Aucune donnée vous concernant ou concernant votre Mac n’est envoyée lors de ces vérifications ; les opérateurs de ces serveurs voient une connexion depuis votre adresse IP, comme pour toute connexion.</li>
 <li><strong>Activation et vérification de la licence (édition Direct).</strong> Lorsque vous activez SysDial Pro, puis environ une fois par jour, SysDial contacte notre serveur de licences à l’adresse api.sysdial.app. Il envoie votre code d’activation ou jeton de licence, une empreinte de votre Mac (un hachage à sens unique de son identifiant matériel, impossible à reconvertir en identifiant ; comme elle est liée à votre licence, elle constitue une donnée personnelle) et le nom du modèle de votre Mac, par exemple « MacBook Pro (16-inch, Nov 2023) », afin que vous puissiez distinguer vos Mac. Nous l’utilisons uniquement pour compter combien de Mac utilisent votre licence et pour désactiver Pro si un achat est remboursé ou si une licence est révoquée. Si vous êtes hors ligne, rien ne change. Il fonctionne sur Cloudflare, avec la base de données dans l’UE.</li>
 <li><strong>Vérification des mises à jour (édition Direct).</strong> Environ une fois par jour, SysDial demande à download.sysdial.app si une nouvelle version est disponible. La requête contient uniquement les numéros de version de SysDial et de Sparkle (le framework de mise à jour) ; aucune information sur vous ou votre Mac n’est envoyée. Notre serveur ne conserve rien sur cette vérification, pas même votre adresse IP. Lorsque vous installez une mise à jour, le serveur comptabilise le téléchargement par jour, version de l’app et pays, comme un téléchargement depuis le site. Vous pouvez désactiver la vérification dans Settings → About → Updates → Check for updates automatically. L’édition Mac App Store est mise à jour par l’App Store.</li>
+<li><strong>Noms de serveurs (édition Direct, SysDial Pro).</strong> Lorsque vous ouvrez Connections, SysDial demande à votre serveur DNS le nom de chaque adresse (une recherche DNS inverse), comme le font les outils du Terminal. Votre fournisseur DNS voit ces requêtes. Vous pouvez désactiver cette fonction dans Réglages → Général → Rechercher les noms de serveurs.</li>
+<li><strong>Base de données de localisation (édition Direct, SysDial Pro).</strong> À la première ouverture de Connections, puis au plus une fois par mois, SysDial télécharge depuis download.sysdial.app une base de données de pays et de propriétaires de réseaux. Aucune adresse de votre Mac n’est envoyée ; notre serveur ne conserve rien sur ce téléchargement, pas même votre adresse IP. Données de pays et de réseau : IP geolocation by <a href="https://db-ip.com" rel="noopener">DB-IP.com</a> (<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>).</li>
 <li><strong>Retours (uniquement si vous les envoyez).</strong> Lorsque vous appuyez sur « Send » dans le formulaire de retour, SysDial envoie votre message à api.sysdial.app/v1/feedback — voir la section « Retours » ci-dessous. Sinon, rien n’est envoyé.</li>
 <li><strong>Compteurs d’usage anonymes (édition Direct).</strong> Au premier lancement et à la fin de votre essai gratuit, SysDial envoie l’identifiant d’installation, l’événement (premier lancement ou fin d’essai), l’édition, la version de l’app et le numéro de build à api.sysdial.app/v1/events — voir la section « Compteurs d’usage anonymes » ci-dessous. Vous pouvez le désactiver dans Settings → About → Share anonymous usage counts.</li>
 </ul>
@@ -139,9 +160,11 @@
 <h2>Autorisations que SysDial peut demander</h2>
 <ul>
 <li><strong>Notifications :</strong> pour afficher les alertes que vous activez. Les notifications sont créées sur votre Mac.</li>
-<li><strong>Contrôler le Finder</strong> (édition Direct) : uniquement lorsque vous cliquez sur Vider la Corbeille dans Stockage, afin que le Finder puisse vider la Corbeille.</li>
-<li><strong>Mot de passe administrateur</strong> (édition Direct) : uniquement lorsque vous réinitialisez l’index Spotlight. Le mot de passe est saisi dans une boîte de dialogue macOS ; SysDial ne le voit ni ne le stocke jamais.</li>
+<li><strong>Contrôler le Finder</strong> (édition Direct) : uniquement lorsque vous cliquez sur Vider la Corbeille dans Stockage, afin que le Finder puisse vider la Corbeille, ou lorsque vous désinstallez une application qui a laissé des fichiers dans des dossiers système, afin que le Finder puisse les placer dans la Corbeille.</li>
+<li><strong>Mot de passe administrateur</strong> (édition Direct) : uniquement lorsque vous réinitialisez l’index Spotlight ou désinstallez une application qui a laissé des fichiers dans des dossiers système. Le mot de passe est saisi dans une boîte de dialogue macOS ; SysDial ne le voit ni ne le stocke jamais.</li>
 </ul>
+<h2>Accès complet au disque (facultatif)</h2>
+<p>SysDial ne demande jamais l’accès complet au disque de lui-même. Lorsque vous désinstallez une application, macOS protège les dossiers de données de cette application. Vous pouvez autoriser SysDial dans Réglages Système → Confidentialité et sécurité → Accès complet au disque afin que ces dossiers puissent aussi être placés dans la Corbeille. SysDial n’utilise cet accès que pour lister et déplacer les fichiers de l’application que vous choisissez de désinstaller. Vous pouvez le désactiver à tout moment.</p>
 <h2>Achats</h2>
 <ul>
 <li><strong>Édition Mac App Store :</strong> les achats sont traités par Apple. Nous ne recevons pas vos informations de paiement. La politique de confidentialité d’Apple s’applique.</li>
