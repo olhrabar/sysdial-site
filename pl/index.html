@@ -240,6 +240,30 @@
               <img class="step-img" src="../images/app/storage.webp" width="2000" height="1357" loading="lazy" decoding="async" alt="Strona Pamięć masowa w SysDial: elementy bezpieczne do usunięcia wraz z rozmiarami, archiwa Xcode do przejrzenia oraz reset indeksu Spotlight">
             </picture>
           </li>
+          <li class="step" data-i="7">
+            <h3><button type="button" class="step-btn" aria-current="false"><span class="n">08</span><span class="t">Zobacz, z czym łączy się aplikacja</span></button></h3>
+            <p>Wybierz aplikację, aby zobaczyć serwery, z którymi rozmawia: właściciela sieci, kraj, port i protokół. Dziennik z 24 godzin zachowuje połączenia, które już się zakończyły.</p>
+            <picture>
+              <source srcset="../images/app/connections-light.webp" media="(prefers-color-scheme: light)" width="2000" height="1265">
+              <img class="step-img" src="../images/app/connections.webp" width="2000" height="1265" loading="lazy" decoding="async" alt="Arkusz Połączenia w SysDial dla Google Chrome Helper: 24-godzinny dziennik serwerów z właścicielem sieci, krajem, portem, protokołem i liczbą wystąpień">
+            </picture>
+          </li>
+          <li class="step" data-i="8">
+            <h3><button type="button" class="step-btn" aria-current="false"><span class="n">09</span><span class="t">Która aplikacja zużywa baterię</span></button></h3>
+            <p>Historia porządkuje aplikacje według zużytej energii, na baterii i na zasilaczu, z udziałem każdej z nich. Przełączaj się między wybranym okresem a czasem od ostatniego ładowania.</p>
+            <picture>
+              <source srcset="../images/app/energy-light.webp" media="(prefers-color-scheme: light)" width="2000" height="1265">
+              <img class="step-img" src="../images/app/energy.webp" width="2000" height="1265" loading="lazy" decoding="async" alt="Karta Energia na stronie Historia: aplikacje uporządkowane według energii na baterii i na zasilaczu, z udziałem każdej z nich">
+            </picture>
+          </li>
+          <li class="step" data-i="9">
+            <h3><button type="button" class="step-btn" aria-current="false"><span class="n">10</span><span class="t">Odinstaluj aplikację i to, co po niej zostało</span></button></h3>
+            <p>Wybierz aplikację, a SysDial wyświetli ją razem z plikami, które zostawiła w Bibliotece. Odznacz to, co chcesz zachować, a reszta trafi do Kosza, więc możesz ją przywrócić.</p>
+            <picture>
+              <source srcset="../images/app/apps-light.webp" media="(prefers-color-scheme: light)" width="2000" height="1265">
+              <img class="step-img" src="../images/app/apps.webp" width="2000" height="1265" loading="lazy" decoding="async" alt="Strona Aplikacje w SysDial: odinstalowanie Skype, z zaznaczoną aplikacją i dwoma plikami z Biblioteki oraz przyciskiem przeniesienia ich do Kosza">
+            </picture>
+          </li>
           </ol>
           <div class="stage-shadow" data-reveal style="--d:120ms">
           <div class="stage" aria-hidden="true">
@@ -271,6 +295,18 @@
             <source srcset="../images/app/storage-light.webp" media="(prefers-color-scheme: light)" width="2000" height="1196">
             <img src="../images/app/storage.webp" width="2000" height="1357" loading="lazy" decoding="async" alt="Strona Pamięć masowa w SysDial: elementy bezpieczne do usunięcia wraz z rozmiarami, archiwa Xcode do przejrzenia oraz reset indeksu Spotlight">
           </picture>
+          <picture>
+            <source srcset="../images/app/connections-light.webp" media="(prefers-color-scheme: light)" width="2000" height="1265">
+            <img src="../images/app/connections.webp" width="2000" height="1265" loading="lazy" decoding="async" alt="Arkusz Połączenia w SysDial dla Google Chrome Helper: 24-godzinny dziennik serwerów z właścicielem sieci, krajem, portem, protokołem i liczbą wystąpień">
+          </picture>
+          <picture>
+            <source srcset="../images/app/energy-light.webp" media="(prefers-color-scheme: light)" width="2000" height="1265">
+            <img src="../images/app/energy.webp" width="2000" height="1265" loading="lazy" decoding="async" alt="Karta Energia na stronie Historia: aplikacje uporządkowane według energii na baterii i na zasilaczu, z udziałem każdej z nich">
+          </picture>
+          <picture>
+            <source srcset="../images/app/apps-light.webp" media="(prefers-color-scheme: light)" width="2000" height="1265">
+            <img src="../images/app/apps.webp" width="2000" height="1265" loading="lazy" decoding="async" alt="Strona Aplikacje w SysDial: odinstalowanie Skype, z zaznaczoną aplikacją i dwoma plikami z Biblioteki oraz przyciskiem przeniesienia ich do Kosza">
+          </picture>
           </div>
           </div>
         </div>
@@ -289,18 +325,18 @@
           <li><button type="button" class="gl-tile" data-i="0"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="8" height="8" rx="1.5"/><path d="M6 1.5v2M10 1.5v2M6 12.5v2M10 12.5v2M1.5 6h2M1.5 10h2M12.5 6h2M12.5 10h2"/></svg><b>Procesor</b><span>Obciążenie każdego rdzenia, energooszczędnych i wydajnych, z krótkim trendem.</span></button></li>
           <li><button type="button" class="gl-tile" data-i="1"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1.5" y="4.5" width="13" height="7" rx="1.2"/><path d="M4.5 7v2M7 7v2M9.5 7v2M12 7v2M4 11.5v2M12 11.5v2"/></svg><b>Pamięć</b><span>Zajęta z całości, presja i swap oraz co ją zajmuje: aplikacje, wired, skompresowana.</span></button></li>
           <li><button type="button" class="gl-tile" data-i="2"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13V3M5 3L2.6 5.4M5 3l2.4 2.4M11 3v10M11 13l-2.4-2.4M11 13l2.4-2.4"/></svg><b>Sieć</b><span>Prędkość pobierania i wysyłania, szczyt oraz lokalny i publiczny IP.</span></button></li>
-          <li><button type="button" class="gl-tile" data-i="3"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v7M5 6.5L8 9.5l3-3M3 12.5h10"/></svg><b>Wykorzystane dane</b><span>Dziś, ostatnie 7 dni, ten miesiąc i średnio na dzień.</span></button></li>
+          <li><button type="button" class="gl-tile" data-i="3"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1.5" y="5" width="13" height="6.5" rx="1.6"/><path d="M4 9h1M11.5 9h.5"/></svg><b>Dysk</b><span>Zajęte, wolne i łącznie na wybranym woluminie.</span></button></li>
           <li><button type="button" class="gl-tile" data-i="4"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1.5" y="4.5" width="12" height="7" rx="1.8"/><path d="M15 7v2"/><rect x="3.2" y="6.2" width="8.6" height="3.6" rx=".8" fill="currentColor" stroke="none"/></svg><b>Bateria</b><span>Naładowanie i pozostały czas, kondycja, cykle, temperatura i pobór mocy.</span></button></li>
-          <li><button type="button" class="gl-tile" data-i="5"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.5V7a4 4 0 0 1 8 0v4.5l1 1.2H3z"/><path d="M6.6 14a1.5 1.5 0 0 0 2.8 0"/></svg><b>Alerty</b><span>Każdy ustawiony limit z jego stanem: rozpędzony proces, wysokie obciążenie CPU, presja pamięci, mało miejsca na dysku.</span></button></li>
-          <li><button type="button" class="gl-tile" data-i="6"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1.5" y="5" width="13" height="6.5" rx="1.6"/><path d="M4 9h1M11.5 9h.5"/></svg><b>Dysk</b><span>Zajęte, wolne i łącznie na wybranym woluminie.</span></button></li>
+          <li><button type="button" class="gl-tile" data-i="5"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 5.2l7 5.6L8 14V2l3.5 3.2-7 5.6"/></svg><b>Bluetooth</b><span>Poziom baterii AirPods, myszy i klawiatury, z etui i każdą słuchawką.</span></button></li>
+          <li><button type="button" class="gl-tile" data-i="6"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.5V7a4 4 0 0 1 8 0v4.5l1 1.2H3z"/><path d="M6.6 14a1.5 1.5 0 0 0 2.8 0"/></svg><b>Alerty</b><span>Każdy ustawiony limit z jego stanem: rozpędzony proces, wysokie obciążenie CPU, presja pamięci, mało miejsca na dysku.</span></button></li>
           <li><button type="button" class="gl-tile" data-i="7"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1.5" y="4" width="13" height="8" rx="1.5"/><circle cx="8" cy="8" r="2.3"/></svg><b>GPU</b><span>Obciążenie, zajęta pamięć, renderer i tiler.</span></button></li>
         </ul>
       </div>
       <figure class="shot gl-shot" data-reveal style="--d:140ms">
         <i class="gl-hl" aria-hidden="true"></i>
         <picture>
-          <source srcset="../images/panel-light.png" media="(prefers-color-scheme: light)" width="918" height="1336">
-          <img src="../images/panel.png" width="920" height="1336" loading="lazy" decoding="async" alt="Panel SysDial otwarty pod paskiem menu, z kartami procesora, pamięci, sieci, baterii i dysku">
+          <source srcset="../images/app/panel-light.webp" media="(prefers-color-scheme: light)" width="920" height="1660">
+          <img src="../images/app/panel.webp" width="920" height="1660" loading="lazy" decoding="async" alt="Panel SysDial otwarty pod paskiem menu, z kartami procesora, pamięci, sieci, dysku, baterii, Bluetooth, GPU, alertów i najaktywniejszych procesów">
         </picture>
       </figure>
     </div>
@@ -996,8 +1032,8 @@
   const gl = document.querySelector('.gl');
   if (gl) {
     const tiles = [...gl.querySelectorAll('.gl-tile')], hl = gl.querySelector('.gl-hl');
-    // клітинки панелі (2 колонки × 4 ряди) у % від скріну — однакові для panel.png і panel-light.png
-    const COLS = [2.2, 51], ROWS = [1.5, 25.2, 48.9, 72.5], W = 46.8, H = 22.3;
+    // клітинки панелі (2 колонки × 4 ряди) у % від скріну — однакові для panel.webp і panel-light.webp
+    const COLS = [2.3, 51], ROWS = [1.2, 20.3, 39.3, 58.4], W = 46.7, H = 18;
     let cur = -1, hold = false, timer = 0, seen = false;
     const show = (i) => {
       cur = i;
