@@ -1408,9 +1408,9 @@ html:not(.js) .hx-ctl { display: none; }
 .thanks .wrap > * { max-width: 56ch; }
 .thanks h1:focus { outline: none; }
 .thanks .lede { margin: 0; }
-.steps { margin: 32px 0 0; padding: 0; list-style: none; counter-reset: st; font-size: 16px; }
-.steps li { position: relative; margin: 0 0 12px; padding-left: 36px; counter-increment: st; }
-.steps li::before { content: counter(st, decimal-leading-zero); position: absolute; left: 0; top: 2px; font: 600 13px/1.5 var(--mono); color: var(--teal-ink); }
+.thanks .steps { margin: 32px 0 0; padding: 0; list-style: none; counter-reset: st; font-size: 16px; }
+.thanks .steps li { position: relative; margin: 0 0 12px; padding-left: 36px; counter-increment: st; }
+.thanks .steps li::before { content: counter(st, decimal-leading-zero); position: absolute; left: 0; top: 2px; font: 600 13px/1.5 var(--mono); color: var(--teal-ink); }
 .thanks .still { margin: 24px 0 0; font-size: 15px; color: var(--muted); }
 .thanks [hidden] { display: none; }
 
