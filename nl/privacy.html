@@ -58,7 +58,7 @@
   <div class="wrap">
 <h1>Privacybeleid van SysDial</h1>
 <p><em>Deze vertaling wordt aangeboden voor het gemak van de lezer; de Engelse versie op <a href="https://sysdial.app/privacy.html">https://sysdial.app/privacy.html</a> is de gezaghebbende tekst.</em></p>
-<p><strong>Ingangsdatum:</strong> 7 december 2026</p>
+<p><strong>Ingangsdatum:</strong> 22 december 2026</p>
 <p>SysDial is een systeemmonitor voor de macOS-menubalk, gemaakt door Oleksandr Hrabar ("wij", "ons"). Dit beleid legt uit wat SysDial doet met informatie op je Mac. Het geldt voor beide edities: SysDial van sysdial.app (Direct) en SysDial uit de Mac App Store. Het geldt ook voor de website sysdial.app.</p>
 <h2>De korte versie</h2>
 <ul>
@@ -66,14 +66,18 @@
 <li>De app heeft geen accounts, geen advertenties, geen analytics van derden en geen tracking. De enige uitzondering zijn de hieronder beschreven anonieme gebruikstellingen (alleen Direct-editie), die je kunt uitzetten.</li>
 <li>De website sysdial.app telt bezoeken met Cloudflare Web Analytics, zonder cookies en zonder je te identificeren.</li>
 <li>Alles wat SysDial meet, blijft op je Mac.</li>
-<li>SysDial maakt slechts een paar netwerkverbindingen, hieronder vermeld. Alleen de licentiecontrole, de dagelijkse updatecontrole en de anonieme gebruikstellingen in de Direct-editie (de updatecontrole en de tellingen kun je uitzetten) en – alleen als je ervoor kiest die te sturen – feedback bereiken ons; ze sturen alleen wat daarvoor nodig is.</li>
+<li>SysDial maakt slechts een paar netwerkverbindingen, hieronder vermeld. Alleen de licentiecontrole, de dagelijkse updatecontrole, de download van de locatiedatabase voor Connections (hooguit eenmaal per maand) en de anonieme gebruikstellingen in de Direct-editie (de updatecontrole en de tellingen kun je uitzetten) en – alleen als je ervoor kiest die te sturen – feedback bereiken ons; ze sturen alleen wat daarvoor nodig is.</li>
 </ul>
 <h2>Wat SysDial op je Mac uitleest</h2>
 <p>Om zijn metingen te tonen, leest SysDial informatie van macOS terwijl het draait:</p>
 <ul>
 <li>metingen van processor, GPU, geheugen, schijf, batterij, ventilator en temperatuur;</li>
 <li>netwerkactiviteit: huidige snelheid en de hoeveelheid verzonden en ontvangen data;</li>
-<li>in de Direct-editie: de namen, het CPU-gebruik en het geheugengebruik van actieve processen en apps.</li>
+<li>de namen, typen en batterijniveaus van je verbonden Bluetooth-apparaten (bijvoorbeeld een muis, toetsenbord of koptelefoon);</li>
+<li>in de Direct-editie: de namen, het CPU-gebruik en het geheugengebruik van actieve processen en apps;</li>
+<li>in de Direct-editie: hoeveel energie elk van je apps gebruikt, zoals geschat door macOS;</li>
+<li>in de Direct-editie met SysDial Pro: de netwerkverbindingen van je apps, zoals externe adressen, poorten, protocollen en de hoeveelheid verzonden en ontvangen data (niet de inhoud van het verkeer);</li>
+<li>in de Direct-editie met SysDial Pro: wanneer je een app kiest om te verwijderen, de namen en groottes van de bestanden die de app in je Bibliotheek-mappen heeft achtergelaten.</li>
 </ul>
 <p>Deze informatie wordt alleen gebruikt om in SysDial te tonen en om de waarschuwingen te activeren die je inschakelt. Ze verlaat nooit je Mac.</p>
 <h2>Wat SysDial op je Mac opslaat</h2>
@@ -88,7 +92,7 @@
 </thead>
 <tbody>
 <tr>
-<td>Systeemgeschiedenis (CPU, geheugen, netwerk, internetkwaliteit, waarschuwingen)</td>
+<td>Systeemgeschiedenis (CPU, geheugen, netwerk, internetkwaliteit, waarschuwingen; een waarschuwing kan de naam van een Bluetooth-apparaat bevatten)</td>
 <td>De sectie Geschiedenis en de grafieken</td>
 <td>30 dagen</td>
 </tr>
@@ -101,6 +105,21 @@
 <td>Dagelijks verzonden en ontvangen data</td>
 <td>De kaart Netwerkverkeer</td>
 <td>ongeveer 13 maanden</td>
+</tr>
+<tr>
+<td>Verbindingslogboek (Direct-editie, SysDial Pro): met welke adressen en poorten elke app verbinding maakte</td>
+<td>De weergave “Last 24 hours” in Connections</td>
+<td>24 uur. Je kunt het uitzetten of wissen.</td>
+</tr>
+<tr>
+<td>Verzonden Bluetooth-waarschuwingen (SysDial Pro): een eenrichtingsvingerafdruk van het adres van elk apparaat, zodat je per keer opladen één waarschuwing voor een bijna lege batterij krijgt</td>
+<td>Waarschuwingen voor een bijna lege batterij</td>
+<td>Totdat het apparaat is opgeladen</td>
+</tr>
+<tr>
+<td>Energiegeschiedenis (Direct-editie, SysDial Pro): de energie die elke app gebruikt, op batterij en op de netadapter</td>
+<td>Geschiedenis → “Energy” en de kaart “Battery”</td>
+<td>7 dagen</td>
 </tr>
 <tr>
 <td>Instellingen: thema, lay-out, waarschuwingsregels, genegeerde apps</td>
@@ -132,6 +151,8 @@
 <li><strong>Controles van internetkwaliteit (SysDial Pro).</strong> Om latentie te meten en storingen te detecteren, opent SysDial korte verbindingen met bekende publieke servers (Cloudflare 1.1.1.1 en Google 8.8.8.8) en zoekt het een willekeurige naam op via je DNS-server. Bij deze controles worden geen gegevens over jou of je Mac verzonden; de beheerders van die servers zien een verbinding vanaf jouw IP-adres, zoals bij elke verbinding.</li>
 <li><strong>Licentieactivering en -controle (Direct-editie).</strong> Wanneer je SysDial Pro activeert, en daarna ongeveer eenmaal per dag, maakt SysDial contact met onze licentieserver op api.sysdial.app. Daarbij worden je activeringscode of licentietoken, een vingerafdruk van je Mac (een eenrichtingshash van de hardware-ID die niet terug te herleiden is naar die ID; omdat deze aan je licentie is gekoppeld, geldt hij als persoonsgegeven) en de modelnaam van je Mac gestuurd, zoals “MacBook Pro (16-inch, Nov 2023)”, zodat je je Macs uit elkaar kunt houden. We gebruiken dit alleen om te tellen hoeveel Macs je licentie gebruiken en om Pro uit te zetten als een aankoop wordt terugbetaald of een licentie wordt ingetrokken. Als je offline bent, verandert er niets. De server draait op Cloudflare, met de database in de EU.</li>
 <li><strong>Updatecontrole (Direct-editie).</strong> Ongeveer eenmaal per dag vraagt SysDial aan download.sysdial.app of er een nieuwe versie beschikbaar is. Het verzoek bevat alleen de versienummers van SysDial en Sparkle (het updateframework); er wordt geen informatie over jou of je Mac verstuurd. Onze server slaat niets over deze controle op, zelfs je IP-adres niet. Wanneer je een update installeert, telt de server de download per dag, appversie en land, net als bij een download van de website. Je kunt de controle uitzetten in Settings → About → Updates → Check for updates automatically. De Mac App Store-editie wordt door de App Store bijgewerkt.</li>
+<li><strong>Servernamen (Direct-editie, SysDial Pro).</strong> Wanneer je Connections opent, vraagt SysDial je DNS-server naar de naam van elk adres (een reverse DNS-opzoeking), zoals Terminal-tools dat doen. Je DNS-provider ziet deze opzoekingen. Je kunt dit uitzetten bij Instellingen → Algemeen → Servernamen opzoeken.</li>
+<li><strong>Locatiedatabase (Direct-editie, SysDial Pro).</strong> Wanneer je Connections voor het eerst opent, en daarna hooguit eenmaal per maand, downloadt SysDial van download.sysdial.app een database met landen en netwerkeigenaren. Er worden geen adressen van je Mac verstuurd; onze server slaat niets over deze download op, zelfs je IP-adres niet. Land- en netwerkgegevens: IP geolocation by <a href="https://db-ip.com" rel="noopener">DB-IP.com</a> (<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>).</li>
 <li><strong>Feedback (alleen als je die verstuurt).</strong> Wanneer je in het feedbackformulier op “Send” drukt, stuurt SysDial je bericht naar api.sysdial.app/v1/feedback — zie het onderdeel “Feedback” hieronder. Anders wordt er niets verzonden.</li>
 <li><strong>Anonieme gebruikstellingen (Direct-editie).</strong> Bij de eerste start en aan het einde van je gratis proefperiode stuurt SysDial de installatie-ID, de gebeurtenis (eerste start of einde van de proefperiode), de editie, de appversie en het buildnummer naar api.sysdial.app/v1/events — zie “Anonieme gebruikstellingen” hieronder. Je kunt dit uitzetten in Settings → About → Share anonymous usage counts.</li>
 </ul>
@@ -139,9 +160,11 @@
 <h2>Rechten die SysDial kan vragen</h2>
 <ul>
 <li><strong>Meldingen:</strong> om de waarschuwingen te tonen die je inschakelt. Meldingen worden op je Mac gemaakt.</li>
-<li><strong>Finder bedienen</strong> (Direct-editie): alleen wanneer je op Prullenbak legen klikt bij Opslag, zodat Finder de Prullenbak kan legen.</li>
-<li><strong>Beheerderswachtwoord</strong> (Direct-editie): alleen wanneer je de Spotlight-index reset. Het wachtwoord wordt ingevoerd in een macOS-dialoogvenster; SysDial ziet of bewaart het nooit.</li>
+<li><strong>Finder bedienen</strong> (Direct-editie): alleen wanneer je op Prullenbak legen klikt bij Opslag, zodat Finder de Prullenbak kan legen, of wanneer je een app verwijdert die bestanden in systeemmappen heeft achtergelaten, zodat Finder ze naar de Prullenbak kan verplaatsen.</li>
+<li><strong>Beheerderswachtwoord</strong> (Direct-editie): alleen wanneer je de Spotlight-index reset of een app verwijdert die bestanden in systeemmappen heeft achtergelaten. Het wachtwoord wordt ingevoerd in een macOS-dialoogvenster; SysDial ziet of bewaart het nooit.</li>
 </ul>
+<h2>Volledige schijftoegang (optioneel)</h2>
+<p>SysDial vraagt nooit uit zichzelf om volledige schijftoegang. Wanneer je een app verwijdert, beschermt macOS de gegevensmappen van die app. Je kunt SysDial toestemming geven bij Systeeminstellingen → Privacy en beveiliging → Volledige schijftoegang, zodat ook die mappen naar de Prullenbak kunnen worden verplaatst. SysDial gebruikt deze toegang alleen om de bestanden van de app die je wilt verwijderen weer te geven en te verplaatsen. Je kunt dit op elk moment uitzetten.</p>
 <h2>Aankopen</h2>
 <ul>
 <li><strong>Mac App Store-editie:</strong> aankopen worden verwerkt door Apple. Wij ontvangen je betalingsgegevens niet. Het privacybeleid van Apple is van toepassing.</li>

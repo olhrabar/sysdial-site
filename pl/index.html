@@ -234,7 +234,7 @@
           </li>
           <li class="step" data-i="6">
             <h3><button type="button" class="step-btn" aria-current="false"><span class="n">07</span><span class="t">Posprzątaj to, co bezpieczne</span></button></h3>
-            <p>Pamięć podręczna aplikacji, logi, pamięć podręczna symulatorów oraz pamięć podręczna npm lub Terraform — z podanym rozmiarem i gotowe do zaznaczenia. Elementy trafiają do Kosza, więc możesz je przywrócić. Indeks Spotlight można zresetować, gdy stanie się zbyt duży.</p>
+            <p>Pamięć podręczna aplikacji, logi, pamięć podręczna symulatorów oraz pamięć podręczna npm lub Terraform — z podanym rozmiarem i gotowe do zaznaczenia. Elementy trafiają do Kosza, więc możesz je przywrócić. Indeks Spotlight można zresetować, gdy stanie się zbyt duży. SysDial Pro (wersja Direct) potrafi też odinstalować aplikację razem z plikami, które po sobie zostawia.</p>
             <picture>
               <source srcset="../images/app/storage-light.webp" media="(prefers-color-scheme: light)" width="2000" height="1196">
               <img class="step-img" src="../images/app/storage.webp" width="2000" height="1357" loading="lazy" decoding="async" alt="Strona Pamięć masowa w SysDial: elementy bezpieczne do usunięcia wraz z rozmiarami, archiwa Xcode do przejrzenia oraz reset indeksu Spotlight">
@@ -455,7 +455,7 @@
     <div class="wrap pv-wrap">
       <div class="pv-copy">
         <h2 data-reveal>Twoje dane zostają na Twoim Macu</h2>
-        <p data-reveal style="--d:80ms">SysDial nie ma kont, reklam, analityki podmiotów trzecich ani śledzenia — tylko anonimowe liczniki użycia, które możesz wyłączyć. Odczyty, historia i śledzone aplikacje są przechowywane wyłącznie na Twoim Macu. Łączy się z internetem tylko w pięciu celach: aby pokazać Twój publiczny adres IP, co możesz wyłączyć, aby sprawdzić jakość internetu oraz, w wersji Direct, aby raz dziennie sprawdzić Twoją licencję i poszukać aktualizacji oraz wysłać te anonimowe liczniki użycia.</p>
+        <p data-reveal style="--d:80ms">SysDial nie ma kont, reklam, analityki podmiotów trzecich ani śledzenia — tylko anonimowe liczniki użycia, które możesz wyłączyć. Odczyty, historia i śledzone aplikacje są przechowywane wyłącznie na Twoim Macu. Łączy się z internetem tylko w siedmiu celach: aby pokazać Twój publiczny adres IP, co możesz wyłączyć, aby sprawdzić jakość internetu, aby sprawdzić nazwy serwerów (Pro: odwrotne zapytania DNS przez Twój serwer DNS), aby pobrać bazę lokalizacji (Pro: z download.sysdial.app, najwyżej raz w miesiącu) oraz, w wersji Direct, aby raz dziennie sprawdzić Twoją licencję i poszukać aktualizacji oraz wysłać te anonimowe liczniki użycia.</p>
         <p data-reveal style="--d:160ms"><a href="privacy.html">Przeczytaj politykę prywatności</a></p>
       </div>
       <!-- куди SysDial ходить у мережу — звірено з кодом: PublicIP (api.ipify.org), QualityMonitor (1.1.1.1, 8.8.8.8, DNS-перевірка), LicenseAPI (api.sysdial.app, раз на добу, Direct), Updater (download.sysdial.app/appcast.xml, раз на добу, Direct), HistoryStore/WatchStore/TrafficStore -->
@@ -472,9 +472,9 @@
         <ul class="pv-out">
           <li style="--dur:7s;--dl:.6s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>api.ipify.org</b><span>Twój publiczny IP, tylko gdy panel jest otwarty: raz, potem znów po 10 minutach lub po zmianie sieci. Można wyłączyć.</span></div></li>
           <li style="--dur:2.6s;--dl:0s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>1.1.1.1 · 8.8.8.8 <em class="tier pro">Pro</em></b><span>Jakość internetu co 30 sekund: ile trwa nawiązanie połączenia. Nic o Tobie nie jest wysyłane.</span></div></li>
-          <li style="--dur:2.6s;--dl:1.3s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>Twój serwer DNS <em class="tier pro">Pro</em></b><span>Jedno zapytanie o losową nazwę co 30 sekund, by odróżnić awarię DNS od zerwanego połączenia.</span></div></li>
+          <li style="--dur:2.6s;--dl:1.3s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>Twój serwer DNS <em class="tier pro">Pro</em></b><span>Jedno zapytanie o losową nazwę co 30 sekund, by odróżnić awarię DNS od zerwanego połączenia. Także nazwy serwerów, tylko gdy Connections jest otwarte.</span></div></li>
           <li style="--dur:7s;--dl:2.4s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>api.sysdial.app</b><span>Sprawdzanie licencji · wersja Direct, raz dziennie</span></div></li>
-          <li style="--dur:7s;--dl:3.4s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>download.sysdial.app</b><span>Sprawdzanie aktualizacji · wersja Direct, raz dziennie. Możesz je wyłączyć.</span></div></li>
+          <li style="--dur:7s;--dl:3.4s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>download.sysdial.app</b><span>Sprawdzanie aktualizacji · wersja Direct, raz dziennie. Możesz je wyłączyć. Baza lokalizacji · Pro, najwyżej raz w miesiącu.</span></div></li>
           <li style="--dur:7s;--dl:4.4s"><i class="pv-line" aria-hidden="true"><s></s></i><div class="pv-to"><b>api.sysdial.app</b><span>Anonimowe liczniki użycia · wersja Direct, przy pierwszym uruchomieniu i na koniec okresu próbnego. Możesz je wyłączyć.</span></div></li>
           <li class="pv-no"><i class="pv-line" aria-hidden="true"></i><div class="pv-to"><b>Analityka podmiotów trzecich, reklamy, konta</b><span>Brak. Nic więcej nie opuszcza Twojego Maca.</span></div></li>
         </ul>
