@@ -176,7 +176,7 @@ Also inside that same JS-built template (template-literal strings, still just te
 - h2: "Free, with Pro when you need more"
 - Intro paragraph
 - Table headers: "Feature", "Free", "Pro" — **"Free" and "Pro" here stay English** (column headers for the tier badges, same hard rule), translate "Feature"
-- 14 table rows — each has a main `<td>` sentence and most have a `<small>` sub-line; translate both for all 14 rows. The ✓ and — symbols in the Free/Pro columns stay as-is, don't touch those cells.
+- 17 table rows — each has a main `<td>` sentence and most have a `<small>` sub-line; translate both for all 17 rows. The ✓ and — symbols in the Free/Pro columns stay as-is, don't touch those cells.
 
 ### `#privacy` teaser section (on the homepage, not the policy page itself)
 - h2: "Your data stays on your Mac"

@@ -48,7 +48,7 @@ def reuse(code):
     a=idx.rindex('<table class="plans">'); b=idx.index('</table>',a)+8
     tbl=idx[a:b]
     rows=re.findall(r'<tr[^>]*>.*?</tr>',tbl,re.S)
-    assert len(rows)==15
+    assert len(rows)==18
     # row index 5 = Window row (first "no" row) gets class="line"
     assert rows[5].startswith('<tr><td>') and '<td class="no">' in rows[5] and '<td class="yes">✓</td></tr>' in rows[5] and '<td class="no">' not in rows[4]
     tbl=tbl.replace(rows[5],rows[5].replace('<tr>','<tr class="line">',1),1)
