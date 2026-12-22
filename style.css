@@ -705,6 +705,8 @@ p.try { padding-left: 0; background: none; box-shadow: none; color: var(--muted)
     .js .builder .bld { align-items: center; }
     .js .builder .ctl { margin: 14px 0 12px; }
     .js .builder .real { margin-top: 16px; }
+    /* панель 920×1660 (9 карток) стискається за висотою вікна, щоб влізти в прикріплену секцію */
+    .js .gl-shot { width: min(100%, calc((100vh - 110px) * .5542)); margin-inline: auto; }
     .js .bld-panel img { width: auto; max-width: 100%; max-height: calc(100vh - 110px); margin-inline: auto; }
     .js .themes .intro { margin-bottom: 18px; }
     .js .tstage { width: min(1000px, max(480px, calc((100vh - 360px) * 1.567))); }

@@ -176,7 +176,7 @@ Also inside that same JS-built template (template-literal strings, still just te
 - h2: "Free, with Pro when you need more"
 - Intro paragraph
 - Table headers: "Feature", "Free", "Pro" — **"Free" and "Pro" here stay English** (column headers for the tier badges, same hard rule), translate "Feature"
-- 14 table rows — each has a main `<td>` sentence and most have a `<small>` sub-line; translate both for all 14 rows. The ✓ and — symbols in the Free/Pro columns stay as-is, don't touch those cells.
+- 17 table rows — each has a main `<td>` sentence and most have a `<small>` sub-line; translate both for all 17 rows. The ✓ and — symbols in the Free/Pro columns stay as-is, don't touch those cells.
 
 ### `#privacy` teaser section (on the homepage, not the policy page itself)
 - h2: "Your data stays on your Mac"
@@ -234,3 +234,8 @@ uk Навантаження, використана пам’ять, renderer і
 ## Added 07.12.2026: 1.4 notarization badge and network FAQ
 Keys: hero `.notary` pill text and one-sentence tip (`index.html`, all 13; the same sentence is the bubble and `#notary-tip`); `pricing.html` `.assure` 4th block h3 + p (no icon); FAQ `#notarized` (Q + A, second entry); FAQ `#faq-network` (Q + A, last entry). Pricing strings live in `tools/pricing-i18n/strings/*.py` as `a4h a4p qs as_ qnet anet`; hero strings are in each `index.html`.
 Stay English: Apple, Developer ID, Apple Developer ID, SysDial, SysDial Pro, api.sysdial.app, download.sysdial.app. "Notarized" uses the verb of Apple's own docs in each language (de notarisiert, fr notarisée, es notarizada, it notarizzata, nl genotariseerd, pt notarizado, pl notaryzowane, cs notarizováno, sk notarizované, hr notarizirano, ro notarizat, uk нотаризовано). Not "certified/approved". Machine-drafted: native check welcome, especially pl, hr, uk, sk, cs.
+
+## Added 21.12.2026: 1.5 steps in `#memory` and the Bluetooth tile in `#glance`
+- `#memory` has three new steps after 07: 08 "See where an app connects" (Connections), 09 "Which app drains the battery" (Energy per app, History), 10 "Uninstall an app, and what it left behind" (Apps). Each has a title, one paragraph and an `alt=` text; every screenshot appears twice (list and `.stage`), keep both `alt=` copies identical. All three are Pro (no badge on the steps, the section is Pro).
+- `#glance`: the "Data used" tile was removed (the new panel screenshot has no Network transfer card). Tile order now follows the panel: Processor, Memory, Network, Disk, Battery, Bluetooth, Alerts, GPU. New tile "Bluetooth" (name not translated), EN "Battery of your AirPods, mouse and keyboard, with the case and each earbud." The panel `alt=` lists the new cards.
+- Panel image is now `images/app/panel.webp` / `panel-light.webp` (920x1660); the old `images/panel.png` / `panel-light.png` are gone.
